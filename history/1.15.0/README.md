@@ -6,4 +6,12 @@
 
 # 플립링 1.15.0
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+<div align="center">
+
 [차수 설명](../../docs/versions/1.15.0.md) · [직전 비교](../../docs/revision-audit/1.15.0.md) · [소스](소스/)
+
+</div>
+

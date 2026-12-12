@@ -1,7 +1,16 @@
 <a name="️-화면이미지-자료-12"></a>
+
 # 화면·이미지 자료 12
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+<div align="center">
+
 [전체 목차](../IMAGE_MATERIALS.md)
+
+</div>
+
 
 **원문 이미지:** [1b8bcfe22cad_en-page-4.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/1b8bcfe22cad_en-page-4.png)
 

@@ -6,6 +6,11 @@
 
 # FlipRing · Level 5 — Expert
 
-Compare fonts, page geometry, embedded images and text extraction across formats. A file that opens can still have layout changes.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Compare fonts, page geometry, embedded images and text extraction across formats.**
+
+A file that opens can still have layout changes.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

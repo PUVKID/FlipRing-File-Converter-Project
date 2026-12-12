@@ -16,20 +16,48 @@
 A Windows app for file conversion, PDF editing, and OCR in one screen.
 
 <!-- project-levels:start -->
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 1.15.0 · simpler screens and actual conversion previews
 
-Four main destinations and a More tools menu reduce the initial information density. Preview converts one temporary copy (up to 128 MiB) with the same engine, reports actual output bytes and format-loss warnings, and offers a matching recovery action on failure. Existing formats, PDF/OCR, Korean/English, and light/dark/system themes remain available. The 60-second preview limit requests cancellation; temporary files remain until the worker finishes.
+**Four main destinations and a More tools menu reduce the initial information density.**
+
+Preview converts one temporary copy (up to 128 MiB) with the same engine, reports actual output bytes and format-loss warnings, and offers a matching recovery action on failure.
+
+Existing formats, PDF/OCR, Korean/English, and light/dark/system themes remain available.
+
+The 60-second preview limit requests cancellation; temporary files remain until the worker finishes.
 
 [Version details](../docs/versions/1.15.0.md) · [Source](../history/1.15.0/소스/) · [Full comparison](../docs/revision-audit/1.15.0.md) · [Actual deployment checks](../docs/1.15.0_배포확인.md)
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 1.14.0 · consistent spacing and a Rust theme engine
 
-Keeps the existing conversion, PDF, OCR, and history workflows while refining spacing, typography, and control states. A bundled Rust program generates Qt styles at startup and when the theme changes. Source-level Qt checks, actual font checks, icon contrast, and an HWPX-to-PDF sample are documented separately from testing the new executable and installer. The new executable was rebuilt with PyInstaller, and Windows 1.14.0 was freshly installed: all 1,232 distributed installed files matched their build hashes. Actual GUI JPG-to-PNG and installed-app HWPX-to-DOCX conversion preserved the originals; the complete test-document text matched. Hover feedback is quieter, stays inside each cell, and stops after immediate pointer exit. A one-time simultaneous crash of the compiler and app was followed by successful standalone compilation, startup, installation and conversion; its initial cause remains unconfirmed. Physical Explorer Shift-drag was not rerun for this installed build.
+**Keeps the existing conversion, PDF, OCR, and history workflows while refining spacing, typography, and control states.**
+
+A bundled Rust program generates Qt styles at startup and when the theme changes.
+
+Source-level Qt checks, actual font checks, icon contrast, and an HWPX-to-PDF sample are documented separately from testing the new executable and installer.
+
+The new executable was rebuilt with PyInstaller, and Windows 1.14.0 was freshly installed: all 1,232 distributed installed files matched their build hashes.
+
+Actual GUI JPG-to-PNG and installed-app HWPX-to-DOCX conversion preserved the originals; the complete test-document text matched.
+
+Hover feedback is quieter, stays inside each cell, and stops after immediate pointer exit.
+
+A one-time simultaneous crash of the compiler and app was followed by successful standalone compilation, startup, installation and conversion; its initial cause remains unconfirmed.
+
+Physical Explorer Shift-drag was not rerun for this installed build.
 
 [Version details (Korean source)](../docs/versions/1.14.0.md) · [Source](../history/1.14.0/소스/) · [Full comparison with 1.13 (Korean source)](../docs/revision-audit/1.14.0.md) · [Current check scope (Korean source)](../docs/1.14.0_배포확인.md)
 
 
 <a id="1130--작업-완성도-확장"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 1.13.0 · more complete workflows
 
 Expands before/after comparison, compatibility guidance, optional metadata cleanup, and task recovery. The executable, installer, and full source ZIP were built and their component files compared. Windows installation, comparison of all installed files, and startup of the new distributed executable were checked. Actual Explorer Shift-drag checks confirmed PNG/PDF creation, original preservation, and center cancellation. The user directly checked light/dark screens and motion in file dialogs, PDF, OCR, and review tools. [Distribution check scope (Korean source)](../docs/1.13.0_배포확인.md) is documented separately.
@@ -37,35 +65,57 @@ Expands before/after comparison, compatibility guidance, optional metadata clean
 [Version description (Korean source)](../docs/versions/1.13.0.md) · [Source (Korean source)](../history/1.13.0/소스/) · [Preceding comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) · [Final public-source synchronization comparison (Korean source)](../docs/revision-audit/1.13.0-최종동기화.md)
 
 <a id="1121--문서-입력-보완"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 1.12.1 · improved document input
 
-Improves ABW/DIF input, HWP/HWPX image boundaries, and preset spacing. Executables, installers, and full source were built, with Windows installation/startup checked. Actual Explorer conversion/cancellation and generated files were compared; remaining checks are recorded in the detailed document.
+**Improves ABW/DIF input, HWP/HWPX image boundaries, and preset spacing.**
+
+Executables, installers, and full source were built, with Windows installation/startup checked.
+
+Actual Explorer conversion/cancellation and generated files were compared; remaining checks are recorded in the detailed document.
 
 [Version description (Korean source)](../docs/versions/1.12.1.md) · [Source (Korean source)](../history/1.12.1/소스/) · [Preceding comparison (Korean source)](../docs/revision-audit/1.12.1.md)
 
-Installation and redetection from Pandoc 3.13 to 3.14 were confirmed with exit code 0 through the actual installation backend. This is distinct from testing a click on the app's installation button.
+Installation and redetection from Pandoc 3.13 to 3.14 were confirmed with exit code 0 through the actual installation backend.
+
+This is distinct from testing a click on the app's installation button.
 
 <a id="1120--빠른-작업과-라이트다크-테마"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 1.12.0 · quick tasks and light/dark themes
 
-Run saved conversion settings directly with Shift-drag. Adds batch conversion retaining folder structure, target sizes, before/after comparison, queues, result cleanup, and undo. Saves light/dark/system theme selection; external tools are installed through the app's installation buttons.
+**Run saved conversion settings directly with Shift-drag.**
+
+Adds batch conversion retaining folder structure, target sizes, before/after comparison, queues, result cleanup, and undo.
+
+Saves light/dark/system theme selection; external tools are installed through the app's installation buttons.
 
 [1.12 usage and 50 improvements (Korean source)](../docs/versions/1.12.0.md) · [Installer and full source](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.12.0)
 
 <a id="읽는-수준-선택"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Choose a reading level
 
-| Level | What this guide covers |
-| --- | --- |
-| [LEVEL 1 - Beginner (Korean source)](../docs/읽기안내/레벨1.md) | Unfamiliar terms explained with actual behavior, examples, and easily misunderstood limits. |
-| [LEVEL 2 - Explorer (Korean source)](../docs/읽기안내/레벨2.md) | Inputs, processing, outputs, feature connections, and revision changes. |
-| [LEVEL 3 - Practitioner (Korean source)](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and checking failures. |
-| [LEVEL 4 - Advanced (Korean source)](../docs/읽기안내/레벨4.md) | Module design, state transitions, verification boundaries, and implementation choices. |
-| [LEVEL 5 - Expert (Korean source)](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
+| Level | What this guide covers |
+| :--- | :--- |
+| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/읽기안내/레벨1.md) | Unfamiliar terms explained with actual behavior, examples, and easily misunderstood limits. |
+| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/읽기안내/레벨2.md) | Inputs, processing, outputs, feature connections, and revision changes. |
+| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and checking failures. |
+| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Module design, state transitions, verification boundaries, and implementation choices. |
+| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
 
 All guides cover the same project and all revisions. The existing detailed body remains below.
 <!-- project-levels:end -->
 <a id="1110--간단한-기본-화면과-문서-변환"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 1.11.0 · a simple default screen and document conversion
 
 Start with select file → select format → convert; expand advanced options for detailed PDF/OCR settings.
@@ -105,13 +155,22 @@ The executable and installer have no code-signing certificate applied.
 <a name="implementation-details"></a>
 <a name="-파일-선택부터-결과-보존까지"></a>
 <a id="파일-선택부터-결과-보존까지"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## From file selection to preserving results
 
-- App and conversion: `app.py` connects windows, tray, and file selection; `engine.py` identifies input types, possible target formats, and external converters.
-- PDF and preflight: `pdf_panel.py` and `pdf_tools.py` configure/execute PDF requests; `flipring_workflow.py` handles named presets and per-file preflight.
-- Preview and workspace: `preview_panel.py`/`pdf_pages.py` handle previews and page operations; later `workspace_core.py`/`workspace_ui.py` form a workspace centered on recipes, watch folders, and search.
+- **App and conversion**: `app.py` connects windows, tray, and file selection; `engine.py` identifies input types, possible target formats, and external converters.
+- **PDF and preflight**: `pdf_panel.py` and `pdf_tools.py` configure/execute PDF requests; `flipring_workflow.py` handles named presets and per-file preflight.
+- **Preview and workspace**: `preview_panel.py`/`pdf_pages.py` handle previews and page operations; later `workspace_core.py`/`workspace_ui.py` form a workspace centered on recipes, watch folders, and search.
 
-Select files, target formats/tasks, pages, and quality. Check required tools and input/output disk space, process through the task queue, then open results. A successful conversion indicator does not guarantee OCR context or row/column reconstruction quality; inspect the results directly. Input/output paths may remain in task history.
+**Select files, target formats/tasks, pages, and quality.**
+
+Check required tools and input/output disk space, process through the task queue, then open results.
+
+A successful conversion indicator does not guarantee OCR context or row/column reconstruction quality; inspect the results directly.
+
+Input/output paths may remain in task history.
 
 Preset validation conditions preserved since 1.7.0 are:
 
@@ -137,13 +196,20 @@ Partial copies from before screen changes are not independent installers; first 
 <a name="latest-changes"></a>
 <a name="-최신차수에서-달라진-점"></a>
 <a id="최신차수에서-달라진-점"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## What changed in the latest revision
 
-Actual 1.11.0 checks and distribution configuration are linked in the new guidance above. Below are screens and usage examples from the earlier 1.9.0 public baseline.
+**Actual 1.11.0 checks and distribution configuration are linked in the new guidance above.**
+
+Below are screens and usage examples from the earlier 1.9.0 public baseline.
 
 **1.9.0 · file workspace and review tools**
 
-Expands one workspace for collecting files and choosing target formats, sizes, page specifications, and processing order. Defaults to local processing and saving new results while preserving originals.
+Expands one workspace for collecting files and choosing target formats, sizes, page specifications, and processing order.
+
+Defaults to local processing and saving new results while preserving originals.
 
 - Connects Ctrl+K quick commands, copying naming rules, history search/filter/copy, and wheel customization.
 - Builds PDF/image combinations and recipes from file cards, applying the same processing order to stable inputs in user-enabled watch folders.
@@ -153,6 +219,7 @@ Expands one workspace for collecting files and choosing target formats, sizes, p
 
 <a name="️-작업-공간과-실제-작업-모션"></a>
 <a id="작업-공간과-실제-작업-모션"></a>
+
 ### Workspace and actual task motion
 
 ![Actual Qt render of the FlipRing 1.9 Korean workspace (Korean source)](../assets/screenshots/1.9.0/workspace-ko.png)
@@ -161,10 +228,15 @@ The [English workspace (Korean source)](../assets/screenshots/1.9.0/workspace-en
 
 ![File cards and completion motion connected to actual task signals (Korean source)](../assets/screenshots/1.9.0/actual-workflow.gif)
 
-Screen materials are app renders from a Qt virtual screen, distinct from actual monitor-scaling changes, physical Shift-drag, or frame-rate verification. The full rendering scope is 160 images under 5 conditions, with 9 representative images visually reviewed. This landing page uses only Korean/English screens without personal user paths and actual task motion.
+Screen materials are app renders from a Qt virtual screen, distinct from actual monitor-scaling changes, physical Shift-drag, or frame-rate verification.
+
+The full rendering scope is 160 images under 5 conditions, with 9 representative images visually reviewed.
+
+This landing page uses only Korean/English screens without personal user paths and actual task motion.
 
 <a name="-설치본과-공개-소스"></a>
 <a id="설치본과-공개-소스"></a>
+
 ### Installers and public source
 
 New executables, installers, full runtime assets, and legal materials are provided in the local 1.9 delivery folder.
@@ -209,63 +281,77 @@ Connects file conversion and PDF processing around a radial menu and task queues
 [Latest materials in detail (Korean source)](../docs/versions/%EA%B8%B0%EB%B3%B8.md) · [Semantic comparison of all revisions (Korean source)](../docs/VERSIONS.md)
 
 <a id="확인된-전체-버전과-보존-기준본"></a>
+
 ### All confirmed versions and preserved baselines
 
-| Confirmed version/baseline | Preservation scope | Source/description | Comparison |
-| --- | --- | --- | --- |
-| 1.2.0 | Installer configuration AppVersion =1.2.0 identifies earlier Mono source | [Folder (Korean source)](../history/1.2.0/) · [Description (Korean source)](../docs/versions/1.2.0.md) | No evidence for preceding comparison target/order |
-| Before soft-design work | Partial baseline containing only app, PDF screen, and GUI checks | [Folder (Korean source)](../history/부드러운디자인-작업전/) · [Description (Korean source)](../docs/versions/부드러운디자인-작업전.md) | No evidence for preceding comparison target/order |
-| Before button-motion work | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/버튼모션-작업전/) · [Description (Korean source)](../docs/versions/버튼모션-작업전.md) | No evidence for preceding comparison target/order |
-| Before combo work | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/콤보-작업전/) · [Description (Korean source)](../docs/versions/콤보-작업전.md) | No evidence for preceding comparison target/order |
-| Before tab-afterimage work | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/탭잔상-작업전/) · [Description (Korean source)](../docs/versions/탭잔상-작업전.md) | No evidence for preceding comparison target/order |
-| Before hover-contrast work | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/호버대비-작업전/) · [Description (Korean source)](../docs/versions/호버대비-작업전.md) | No evidence for preceding comparison target/order |
-| 1.4.0 | Installer configuration AppVersion =1.4.0 identifies source before the studio redesign | [Folder (Korean source)](../history/1.4.0/) · [Description (Korean source)](../docs/versions/1.4.0.md) | [Full differences from 1.2.0 (Korean source)](../docs/diffs/1.4.0.patch) |
-| Before internal-motion work | 11 Python files preserved before internal-motion expansion | [Folder (Korean source)](../history/내부모션-작업전/) · [Description (Korean source)](../docs/versions/내부모션-작업전.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/내부모션-작업전.patch) |
-| 1.6.0 | Installer configuration AppVersion =1.6.0 identifies source before this work | [Folder (Korean source)](../history/1.6.0/) · [Description (Korean source)](../docs/versions/1.6.0.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/1.6.0.patch) |
-| 1.7.0 | Source expanding this workflow.<br>Installation/actual interaction results are distinguished in separate verification records | [Folder (Korean source)](../history/1.7.0/) · [Description (Korean source)](../docs/versions/1.7.0.md) | [Full differences from 1.6.0 (Korean source)](../docs/diffs/1.7.0.patch) |
-| 1.8.0 | Fixed window, separated areas, and improved scaling renders | [Folder (Korean source)](../history/1.8.0/) · [Description (Korean source)](../docs/versions/1.8.0.md) | [Full differences from 1.7.0 (Korean source)](../docs/diffs/1.8.0.patch) |
-| 1.9.0 | Expanded workspace, recipes, OCR review, and actual-state motion | [Folder (Korean source)](../history/1.9.0/) · [Description (Korean source)](../docs/versions/1.9.0.md) | [Full differences from 1.8.0 (Korean source)](../docs/revision-audit/1.9.0.md) |
+| Confirmed version/baseline | Preservation scope | Source/description | Comparison |
+| :--- | :--- | :--- | :--- |
+| **1.2.0** | Installer configuration AppVersion =1.2.0 identifies earlier Mono source | [Folder (Korean source)](../history/1.2.0/) · [Description (Korean source)](../docs/versions/1.2.0.md) | No evidence for preceding comparison target/order |
+| **Before soft-design work** | Partial baseline containing only app, PDF screen, and GUI checks | [Folder (Korean source)](../history/부드러운디자인-작업전/) · [Description (Korean source)](../docs/versions/부드러운디자인-작업전.md) | No evidence for preceding comparison target/order |
+| **Before button-motion work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/버튼모션-작업전/) · [Description (Korean source)](../docs/versions/버튼모션-작업전.md) | No evidence for preceding comparison target/order |
+| **Before combo work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/콤보-작업전/) · [Description (Korean source)](../docs/versions/콤보-작업전.md) | No evidence for preceding comparison target/order |
+| **Before tab-afterimage work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/탭잔상-작업전/) · [Description (Korean source)](../docs/versions/탭잔상-작업전.md) | No evidence for preceding comparison target/order |
+| **Before hover-contrast work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/호버대비-작업전/) · [Description (Korean source)](../docs/versions/호버대비-작업전.md) | No evidence for preceding comparison target/order |
+| **1.4.0** | Installer configuration AppVersion =1.4.0 identifies source before the studio redesign | [Folder (Korean source)](../history/1.4.0/) · [Description (Korean source)](../docs/versions/1.4.0.md) | [Full differences from 1.2.0 (Korean source)](../docs/diffs/1.4.0.patch) |
+| **Before internal-motion work** | 11 Python files preserved before internal-motion expansion | [Folder (Korean source)](../history/내부모션-작업전/) · [Description (Korean source)](../docs/versions/내부모션-작업전.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/내부모션-작업전.patch) |
+| **1.6.0** | Installer configuration AppVersion =1.6.0 identifies source before this work | [Folder (Korean source)](../history/1.6.0/) · [Description (Korean source)](../docs/versions/1.6.0.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/1.6.0.patch) |
+| **1.7.0** | Source expanding this workflow.<br>Installation/actual interaction results are distinguished in separate verification records | [Folder (Korean source)](../history/1.7.0/) · [Description (Korean source)](../docs/versions/1.7.0.md) | [Full differences from 1.6.0 (Korean source)](../docs/diffs/1.7.0.patch) |
+| **1.8.0** | Fixed window, separated areas, and improved scaling renders | [Folder (Korean source)](../history/1.8.0/) · [Description (Korean source)](../docs/versions/1.8.0.md) | [Full differences from 1.7.0 (Korean source)](../docs/diffs/1.8.0.patch) |
+| **1.9.0** | Expanded workspace, recipes, OCR review, and actual-state motion | [Folder (Korean source)](../history/1.9.0/) · [Description (Korean source)](../docs/versions/1.9.0.md) | [Full differences from 1.8.0 (Korean source)](../docs/revision-audit/1.9.0.md) |
 
 Correspondence between original revisions 1/2 and preserved files was not confirmed. Complete final sources for 1.3/1.5 were also not confirmed, so numbers are not invented to fill gaps. See [preservation scope and comparison limits (Korean source)](../docs/VERSIONS.md).
 
 <a name="preview"></a>
 <a id="이전-18-고정-창-설정-화면"></a>
+
 ### Earlier 1.8 fixed-window settings screen
 
 ![Qt-native render of the FlipRing 1.8 settings screen (Korean source)](../assets/screenshot-1.8-settings.png)
 
-A Qt-native static render generated at 1160×820 logical pixels. Distinct from an actual Windows screenshot, monitor-scaling changes, or frame-rate evidence. The existing configuration materials below also describe earlier preserved versions.
+**A Qt-native static render generated at 1160×820 logical pixels.**
+
+Distinct from an actual Windows screenshot, monitor-scaling changes, or frame-rate evidence.
+
+The existing configuration materials below also describe earlier preserved versions.
 
 <a name="input-processing-output"></a>
 <a name="-입력처리출력"></a>
 <a id="입력처리출력"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Input, processing, and output
 
-| Stage | What this project covers |
-| --- | --- |
-| Input | Local images, documents, media, and PDFs |
-| Processing | PySide6 UI, conversion engine/external tools, page editing, and Tesseract OCR |
-| Output | Files in new formats, edited PDFs, and recognized documents |
+| Stage | What this project covers |
+| :---: | :--- |
+| **Input** | Local images, documents, media, and PDFs |
+| **Processing** | PySide6 UI, conversion engine/external tools, page editing, and Tesseract OCR |
+| **Output** | Files in new formats, edited PDFs, and recognized documents |
 
 ---
 
 <a name="introduction"></a>
 <a name="-프로젝트-소개"></a>
 <a id="프로젝트-소개"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Project introduction
 
 A tool for moving from file conversion to PDF organization in one screen.
 
-FlipRing classifies file formats, shows possible output formats, and processes tasks with Python libraries or external converters. The PDF screen provides page editing and OCR as separate tasks.
+FlipRing classifies file formats, shows possible output formats, and processes tasks with Python libraries or external converters.
+
+The PDF screen provides page editing and OCR as separate tasks.
 
-| Feature | Implementation |
-| --- | --- |
-| File conversion | Images, documents, audio, video, tables, subtitles, and archives |
-| Radial menu | Windows interface centered on selecting supported formats and the tray |
-| PDF editing | Merge, split, extract, delete, rotate, and compress |
-| PDF/image conversion | Combine images into PDFs or save PDF pages as images |
-| OCR | Korean/English recognition and document output with Tesseract |
-| Result preservation | Outputs a new name when an existing name conflicts |
+| Feature | Implementation |
+| :--- | :--- |
+| **File conversion** | Images, documents, audio, video, tables, subtitles, and archives |
+| **Radial menu** | Windows interface centered on selecting supported formats and the tray |
+| **PDF editing** | Merge, split, extract, delete, rotate, and compress |
+| **PDF/image conversion** | Combine images into PDFs or save PDF pages as images |
+| **OCR** | Korean/English recognition and document output with Tesseract |
+| **Result preservation** | Outputs a new name when an existing name conflicts |
 
 ```mermaid
 flowchart LR
@@ -281,6 +367,9 @@ flowchart LR
 <a name="repository-structure"></a>
 <a name="-저장소-구성"></a>
 <a id="저장소-구성"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Repository structure
 
 ```text
@@ -310,47 +399,80 @@ flowchart LR
 <a name="implementation"></a>
 <a name="-주요-기술과-처리-방식"></a>
 <a id="주요-기술과-처리-방식"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Main technologies and processing
 
-Tools depend on file type. Pillow/pi-heif handle images, pypdfium2/pypdf handle PDF reading/editing, and python-docx/ReportLab generate documents. Tabular OCR infers rows/columns from character positions and does not guarantee full reconstruction of complex tables.
+**Tools depend on file type.**
+
+Pillow/pi-heif handle images, pypdfium2/pypdf handle PDF reading/editing, and python-docx/ReportLab generate documents.
+
+Tabular OCR infers rows/columns from character positions and does not guarantee full reconstruction of complex tables.
 
 `engine.convert()` converts in a temporary folder on the original's drive, then moves to a new name. Checks parent/absolute paths and links within archives. PDF output uses exclusive creation to avoid overwriting existing results.
 
 <a name="️-트레이와-원형-메뉴"></a>
 <a id="트레이와-원형-메뉴"></a>
+
 ### Tray and radial menu
 
-The default gesture is dragging a file from Explorer/the desktop while holding Shift. The app checks input state every 30ms and opens the radial menu after movement greater than 10px. It checks the local files actually passed to the menu and accepts drops as copy operations for conversion. The center and unsupported areas do not convert.
+**The default gesture is dragging a file from Explorer/the desktop while holding Shift.**
+
+The app checks input state every 30ms and opens the radial menu after movement greater than 10px.
+
+It checks the local files actually passed to the menu and accepts drops as copy operations for conversion.
+
+The center and unsupported areas do not convert.
 
-Closing the window hides the app in the tray. Exit is selected from the tray menu; pending conversions prompt the user to wait. General conversion and PDF tasks each use one worker thread and their queues do not run together. The helper-tools screen copies installation commands to the clipboard rather than installing automatically.
+Closing the window hides the app in the tray. Exit is selected from the tray menu; pending conversions prompt the user to wait.
+
+General conversion and PDF tasks each use one worker thread and their queues do not run together.
+
+The helper-tools screen copies installation commands to the clipboard rather than installing automatically.
 
 <a name="-화면과-기록"></a>
 <a id="화면과-기록"></a>
+
 ### Screens and history
 
-Screens use PySide6/QPainter and load app-specific SUIT Regular/Medium/SemiBold fonts. Button, selection, and status feedback uses finite animations that stop on hidden screens. Tooltips show filenames and errors as plain text.
+**Screens use PySide6/QPainter and load app-specific SUIT Regular/Medium/SemiBold fonts.**
+
+Button, selection, and status feedback uses finite animations that stop on hidden screens.
+
+Tooltips show filenames and errors as plain text.
 
-Recent conversion history holds at most 200 entries including input/output paths and errors. Corrupt history shows an error without overwriting the existing file. Double-clicking a result selects it in Explorer rather than executing it.
+Recent conversion history holds at most 200 entries including input/output paths and errors.
+
+Corrupt history shows an error without overwriting the existing file. Double-clicking a result selects it in Explorer rather than executing it.
 
 <a name="-pdf-작업과-인식-옵션"></a>
 <a id="pdf-작업과-인식-옵션"></a>
+
 ### PDF tasks and recognition options
 
-| Option | Actual screen values |
-| --- | --- |
-| Page selection | All or `1,3-5`; deletion requires an explicit range |
-| Rotation | 90°/180°/270° |
-| Image quality | 20–95, default 80 |
-| Resolution | 60–600 DPI, default 200 |
-| OCR language | Korean+English, Korean, or English |
-| OCR layout | Automatic PSM 3, single block 6, sparse text 11 |
-| Recognition output | Searchable PDF, TXT, DOCX, or XLSX |
+| Option | Actual screen values |
+| :--- | :--- |
+| **Page selection** | All or `1,3-5`; deletion requires an explicit range |
+| **Rotation** | 90°/180°/270° |
+| **Image quality** | 20–95, default 80 |
+| **Resolution** | 60–600 DPI, default 200 |
+| **OCR language** | Korean+English, Korean, or English |
+| **OCR layout** | Automatic PSM 3, single block 6, sparse text 11 |
+| **Recognition output** | Searchable PDF, TXT, DOCX, or XLSX |
 
-Searchable PDF reconstructs pages as images and adds a recognized-text layer. Word/Excel infer rows/columns from text coordinates and do not fully restore original layouts or merged cells. Image recompression is lossy; lossless cleanup does not guarantee a smaller file. Cancellation requests are passed to the task, preserving results already completed.
+Searchable PDF reconstructs pages as images and adds a recognized-text layer.
+
+Word/Excel infer rows/columns from text coordinates and do not fully restore original layouts or merged cells.
+
+Image recompression is lossy; lossless cleanup does not guarantee a smaller file. Cancellation requests are passed to the task, preserving results already completed.
 
 <a name="quick-start"></a>
 <a name="-빠른-시작"></a>
 <a id="빠른-시작"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Quick start
 
 Prepare dependencies in a Windows Python environment.
@@ -361,7 +483,9 @@ python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements-lock.txt
 ```
 
-The selected public source includes legacy SUIT assets, the current NanumGothic Bold 700 font, screen assets, and legal notices. Complete helper runtimes and OCR language data are part of the customer full-source and distribution configuration; they are not all stored in Git.
+The selected public source includes legacy SUIT assets, the current NanumGothic Bold 700 font, screen assets, and legal notices.
+
+Complete helper runtimes and OCR language data are part of the customer full-source and distribution configuration; they are not all stored in Git.
 
 The `tesseract.exe` and 7-Zip executable binaries required for OCR/archive features are not included.
 
@@ -392,21 +516,27 @@ Build scripts use PyInstaller/Inno Setup and stop if the output folder already e
 <a name="data-settings"></a>
 <a name="-입출력과-도구-구성"></a>
 <a id="입출력과-도구-구성"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Input/output and tool configuration
 
-| Task | Tool or input |
-| --- | --- |
-| Audio/video | FFmpeg |
-| E-books/some documents | Pandoc |
-| Office documents/presentations/tables | LibreOffice |
-| RAR processing | 7-Zip 26.05 extraction tool bundled with the local distribution |
-| OCR | Tesseract and `kor`/`eng` language data |
-| PDF page selection | One-based ranges such as `1,3-5` |
+| Task | Tool or input |
+| :--- | :--- |
+| **Audio/video** | FFmpeg |
+| **E-books/some documents** | Pandoc |
+| **Office documents/presentations/tables** | LibreOffice |
+| **RAR processing** | 7-Zip 26.05 extraction tool bundled with the local distribution |
+| **OCR** | Tesseract and `kor`/`eng` language data |
+| **PDF page selection** | One-based ranges such as `1,3-5` |
 
-PDF tasks reject encrypted PDFs. Image PDFs require OCR to obtain text; ordinary text extraction and OCR are separate paths. Original properties such as layout, equations, and macros may vary with format/tool.
+PDF tasks reject encrypted PDFs. Image PDFs require OCR to obtain text; ordinary text extraction and OCR are separate paths.
+
+Original properties such as layout, equations, and macros may vary with format/tool.
 
 <a name="️-로컬-설정과-검사-코드"></a>
 <a id="로컬-설정과-검사-코드"></a>
+
 ### Local settings and testing code
 
 Earlier 1.8 settings/history are preserved in `%LOCALAPPDATA%/PUVKID/DragWheel/`.
@@ -424,18 +554,21 @@ Windows fonts, OS APIs, and executables for selected features are required.
 <a name="troubleshooting"></a>
 <a name="️-문제-해결"></a>
 <a id="문제-해결"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Troubleshooting
 
-| Symptom | What to check |
-| --- | --- |
-| Converter not found | FFmpeg/Pandoc/LibreOffice installation and search paths |
-| No window after startup | Tray menu or `app.py --settings` |
-| Exit refused | Whether general conversion/PDF tasks have completed |
-| Missing OCR configuration | Tesseract executable and language data |
-| Font/screen asset error | Actual bundled `assets/` font/asset paths and missing required files |
-| PDF page-range error | One-based ranges and the actual page count |
-| PDF rejected | Encryption, empty document, or corruption |
-| Archive conversion rejected | Absolute paths, parent paths, or symbolic links |
+| Symptom | What to check |
+| :--- | :--- |
+| **Converter not found** | FFmpeg/Pandoc/LibreOffice installation and search paths |
+| **No window after startup** | Tray menu or `app.py --settings` |
+| **Exit refused** | Whether general conversion/PDF tasks have completed |
+| **Missing OCR configuration** | Tesseract executable and language data |
+| **Font/screen asset error** | Actual bundled `assets/` font/asset paths and missing required files |
+| **PDF page-range error** | One-based ranges and the actual page count |
+| **PDF rejected** | Encryption, empty document, or corruption |
+| **Archive conversion rejected** | Absolute paths, parent paths, or symbolic links |
 
 The existing MIT license follows the [scope document (Korean source)](../소스/LICENSE.txt). Check separate licenses for external components and fonts as well.
 
@@ -450,37 +583,45 @@ Select, convert, and preserve new results.
 <!-- apps-revision-audit -->
 <a name="-모든-차수보관본과-전체-차이"></a>
 <a id="모든-차수보관본과-전체-차이"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## All revisions, archives, and full differences
 
-Source, settings, resources, usage instructions, and design are preserved together for every revision. Each description distinguishes partial materials from actual product versions.
+**Source, settings, resources, usage instructions, and design are preserved together for every revision.**
+
+Each description distinguishes partial materials from actual product versions.
 
-| Revision/material | Material folder/original | Detailed description · preceding comparison/scope |
-| --- | --- | --- |
-| 1.2.0 | [Material folder (Korean source)](../history/1.2.0) | [Detailed description (Korean source)](../docs/versions/1.2.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.2.0.md) |
-| Before soft-design work | [Material folder (Korean source)](../history/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| Before button-motion work | [Material folder (Korean source)](../history/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| Before combo work | [Material folder (Korean source)](../history/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| Before tab-afterimage work | [Material folder (Korean source)](../history/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| Before hover-contrast work | [Material folder (Korean source)](../history/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| 1.4.0 | [Material folder (Korean source)](../history/1.4.0) | [Detailed description (Korean source)](../docs/versions/1.4.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.4.0.md) |
-| Before internal-motion work | [Material folder (Korean source)](../history/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| 1.6.0 | [Material folder (Korean source)](../history/1.6.0) | [Detailed description (Korean source)](../docs/versions/1.6.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.6.0.md) |
-| 1.7.0 | [Material folder (Korean source)](../history/1.7.0) | [Detailed description (Korean source)](../docs/versions/1.7.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.7.0.md) |
-| 1.8.0 | [Material folder (Korean source)](../history/1.8.0) | [Detailed description (Korean source)](../docs/versions/1.8.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.8.0.md) |
-| 1.9.0 | [Material folder (Korean source)](../history/1.9.0) | [Detailed description (Korean source)](../docs/versions/1.9.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.9.0.md) |
-| 1.10.0 | [Folder (Korean source)](../history/1.10.0/) | [Description (Korean source)](../docs/versions/1.10.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.10.0.md) |
-| 1.11.0 | [Folder (Korean source)](../history/1.11.0/) | [Description (Korean source)](../docs/versions/1.11.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.11.0.md) |
-| 1.12.0 | [Folder (Korean source)](../history/1.12.0/) | [Description (Korean source)](../docs/versions/1.12.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.0.md) |
-| 1.14.0 | [Folder](../history/1.14.0/) | [Description (Korean source)](../docs/versions/1.14.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.14.0.md) |
-| 1.13.0 | [Folder (Korean source)](../history/1.13.0/) | [Description (Korean source)](../docs/versions/1.13.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) |
-| 1.12.1 | [Folder (Korean source)](../history/1.12.1/) | [Description (Korean source)](../docs/versions/1.12.1.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.1.md) |
-| Final | [Folder (Korean source)](../소스/) | [Description (Korean source)](../docs/versions/최종.md)<br>[Full comparison (Korean source)](../docs/revision-audit/최종.md) |
-| Current source | Remote 726 baseline: [Material folder (Korean source)](../%EC%86%8C%EC%8A%A4)<br>Current candidate: [Folder (Korean source)](../소스/) | Remote 726 baseline: [Detailed description (Korean source)](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>Current candidate: [Description (Korean source)](../docs/revision-audit/현행소스.md)<br>Remote 726 baseline: [Full comparison/scope (Korean source)](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>Current candidate: [Full comparison (Korean source)](../docs/revision-audit/현행소스.md) |
-| Unique working code and documents | [Material folder (Korean source)](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [Detailed description (Korean source)](../docs/SOURCE_MATERIALS.md)<br>[Full comparison/scope (Korean source)](../docs/2026-11-02_%EA%B3%B5%EA%B0%9C%EB%B0%98%EC%98%81%EC%9E%AC%EA%B0%9C%EA%B2%80%EC%A6%9D.md) |
+| Revision/material | Material folder/original | Detailed description · preceding comparison/scope |
+| :--- | :--- | :--- |
+| **1.2.0** | [Material folder (Korean source)](../history/1.2.0) | [Detailed description (Korean source)](../docs/versions/1.2.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.2.0.md) |
+| **Before soft-design work** | [Material folder (Korean source)](../history/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84.md) |
+| **Before button-motion work** | [Material folder (Korean source)](../history/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
+| **Before combo work** | [Material folder (Korean source)](../history/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84.md) |
+| **Before tab-afterimage work** | [Material folder (Korean source)](../history/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84.md) |
+| **Before hover-contrast work** | [Material folder (Korean source)](../history/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84.md) |
+| **1.4.0** | [Material folder (Korean source)](../history/1.4.0) | [Detailed description (Korean source)](../docs/versions/1.4.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.4.0.md) |
+| **Before internal-motion work** | [Material folder (Korean source)](../history/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
+| **1.6.0** | [Material folder (Korean source)](../history/1.6.0) | [Detailed description (Korean source)](../docs/versions/1.6.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.6.0.md) |
+| **1.7.0** | [Material folder (Korean source)](../history/1.7.0) | [Detailed description (Korean source)](../docs/versions/1.7.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.7.0.md) |
+| **1.8.0** | [Material folder (Korean source)](../history/1.8.0) | [Detailed description (Korean source)](../docs/versions/1.8.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.8.0.md) |
+| **1.9.0** | [Material folder (Korean source)](../history/1.9.0) | [Detailed description (Korean source)](../docs/versions/1.9.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.9.0.md) |
+| **1.10.0** | [Folder (Korean source)](../history/1.10.0/) | [Description (Korean source)](../docs/versions/1.10.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.10.0.md) |
+| **1.11.0** | [Folder (Korean source)](../history/1.11.0/) | [Description (Korean source)](../docs/versions/1.11.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.11.0.md) |
+| **1.12.0** | [Folder (Korean source)](../history/1.12.0/) | [Description (Korean source)](../docs/versions/1.12.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.0.md) |
+| **1.14.0** | [Folder](../history/1.14.0/) | [Description (Korean source)](../docs/versions/1.14.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.14.0.md) |
+| **1.13.0** | [Folder (Korean source)](../history/1.13.0/) | [Description (Korean source)](../docs/versions/1.13.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) |
+| **1.12.1** | [Folder (Korean source)](../history/1.12.1/) | [Description (Korean source)](../docs/versions/1.12.1.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.1.md) |
+| **Final** | [Folder (Korean source)](../소스/) | [Description (Korean source)](../docs/versions/최종.md)<br>[Full comparison (Korean source)](../docs/revision-audit/최종.md) |
+| **Current source** | Remote 726 baseline: [Material folder (Korean source)](../%EC%86%8C%EC%8A%A4)<br>Current candidate: [Folder (Korean source)](../소스/) | Remote 726 baseline: [Detailed description (Korean source)](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>Current candidate: [Description (Korean source)](../docs/revision-audit/현행소스.md)<br>Remote 726 baseline: [Full comparison/scope (Korean source)](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>Current candidate: [Full comparison (Korean source)](../docs/revision-audit/현행소스.md) |
+| **Unique working code and documents** | [Material folder (Korean source)](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [Detailed description (Korean source)](../docs/SOURCE_MATERIALS.md)<br>[Full comparison/scope (Korean source)](../docs/2026-11-02_%EA%B3%B5%EA%B0%9C%EB%B0%98%EC%98%81%EC%9E%AC%EA%B0%9C%EA%B2%80%EC%A6%9D.md) |
 
 <!-- flipring-supported-input -->
 <a name="-hwphwpx-지원-범위"></a>
 <a id="hwphwpx-지원-범위"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## HWP/HWPX support scope
 
 1.11.0 provides conversion paths for representative Office/ODF formats and readable HWP/HWPX inputs.
@@ -497,7 +638,7 @@ See the [document support guide (Korean source)](../소스/1.10-문서지원안�
 
 <!-- flipring-previous-support-726 -->
 <details>
-<summary>HWP/HWPX classification records at the earlier public baseline</summary>
+<summary><strong>HWP/HWPX classification records at the earlier public baseline</strong></summary>
 
 The following paragraphs record classification when the [public source at fixed commit 726](https://github.com/PUVKID/FlipRing-File-Converter-Project/blob/7263d0da863ca4cad903130b86dd0446ece2a258/%EC%86%8C%EC%8A%A4/engine.py) was inspected.
 
@@ -513,6 +654,7 @@ This was direct inspection of input-classification code; actual HWP conversion t
 
 <a name="️-차수별-화면과-검증-이미지"></a>
 <a id="차수별-화면과-검증-이미지"></a>
+
 ### Screens and verification images by revision
 
 [Original images, revision-specific sources, and file hashes (Korean source)](../docs/IMAGE_MATERIALS.md) provide screens and synthetic test inputs.

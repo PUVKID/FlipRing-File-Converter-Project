@@ -6,6 +6,14 @@
 
 # FlipRing · Level 1 — Beginner
 
-Choose a file, select a conversion and inspect the result without losing the original.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Choose a file, select a conversion and inspect the result without losing the original.**
+
+<div align="center">
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
+
+</div>
+

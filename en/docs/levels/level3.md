@@ -6,6 +6,11 @@
 
 # FlipRing · Level 3 — Practitioner
 
-Try a copy of a short document. Check the preview, output folder, page count and text selection after conversion.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Try a copy of a short document.**
+
+Check the preview, output folder, page count and text selection after conversion.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)

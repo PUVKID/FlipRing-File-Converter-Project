@@ -1,7 +1,16 @@
 <a name="️-화면이미지-자료-6"></a>
+
 # 화면·이미지 자료 6
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+<div align="center">
+
 [전체 목차](../IMAGE_MATERIALS.md)
+
+</div>
+
 
 **원문 이미지:** [92ec7af02bea_Studio-ko-ocr-fixed-controls.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/92ec7af02bea_Studio-ko-ocr-fixed-controls.png)
 

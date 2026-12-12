@@ -1,7 +1,16 @@
 <a name="️-화면이미지-자료-4"></a>
+
 # 화면·이미지 자료 4
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+<div align="center">
+
 [전체 목차](../IMAGE_MATERIALS.md)
+
+</div>
+
 
 **원문 이미지:** [6beddf7ac561_한글 입력 공백 7.bmp](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/6beddf7ac561_%ED%95%9C%EA%B8%80%20%EC%9E%85%EB%A0%A5%20%EA%B3%B5%EB%B0%B1%207.bmp)
 
