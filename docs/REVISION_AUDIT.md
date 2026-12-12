@@ -1,9 +1,6 @@
 # 차수별 공개 비교
 
-
 <a name="-모든-차수보관본과-전체-차이"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 모든 차수·보관본과 전체 차이
 
@@ -31,11 +28,8 @@
 | **현행소스** | 원격 726 기준: [316개](../%EC%86%8C%EC%8A%A4)<br>현재 후보: [폴더](../소스/) | 원격 726 기준: [보관 범위](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>현재 후보: [설명](../docs/revision-audit/현행소스.md) | 원격 726 기준: [전체 차이·해시](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>현재 후보: [전체 비교](../docs/revision-audit/현행소스.md) |
 | **고유 작업 코드·문서** | [공개 제외·원문 보존 안내](../보존자료/작업소스) | [현재 공개 범위](../docs/SOURCE_MATERIALS.md) | [초기 비교 기준·현재 제외 안내](../docs/2026-11-02_공개반영재개검증.md#작업-원본의-비교-기준) |
 
-
 <!-- flipring-supported-input -->
 <a name="-hwphwpx-지원-범위"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## HWP·HWPX 지원 범위
 

@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 1
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [eded280eabb4_차분한작업도구-시안.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/eded280eabb4_%EC%B0%A8%EB%B6%84%ED%95%9C%EC%9E%91%EC%97%85%EB%8F%84%EA%B5%AC-%EC%8B%9C%EC%95%88.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/enhancement-20261030/gui-final/Mono-ko-file-dialog.png`
 
 **크기·SHA256:** 760×530 · 34,683 B<br>`7335948d5b35c8e6d940111fcd29e41c13eedc496a8d2bcfebc4709d1017c233`
-

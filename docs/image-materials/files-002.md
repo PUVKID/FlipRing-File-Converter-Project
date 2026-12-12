@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 2
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [04ab6b7a55d3_Mono-monochrome-wheel.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/04ab6b7a55d3_Mono-monochrome-wheel.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/enhancement-20261030/gui-final19/Fluid-tab-middle.png`
 
 **크기·SHA256:** 1080×780 · 48,948 B<br>`e22317c2ba78bc0c259639a1a8e443a47ffc71f5513f41e1163371f4c8e3c30f`
-

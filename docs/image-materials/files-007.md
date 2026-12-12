@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 7
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [598e65bae633_Fluid-en-pdf-ocr.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/598e65bae633_Fluid-en-pdf-ocr.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/release-validation/6ead5c8db4fc438a9ccded96d7f08ab3/gui-25-49/FlipRing-ko-pdf-panel.png`
 
 **크기·SHA256:** 1080×780 · 53,531 B<br>`aa86d095839f828e588b5835bfbda388d5e7bd7a8eeb08651172af1662692574`
-

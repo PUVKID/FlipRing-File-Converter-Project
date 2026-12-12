@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 10
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [5dddf298735a_en-page-4.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/5dddf298735a_en-page-4.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/responsive-layout-20261030/render-150-final/en-page-5.png`
 
 **크기·SHA256:** 1740×1230 · 87,897 B<br>`b9b9eaec8f7ee0288d3e494ddef523326c31dfd86ef406f8e6e9431a1fa1aa26`
-

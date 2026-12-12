@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 5
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [d0bb10176613_FlipRing-ko-pdf-error-history.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/d0bb10176613_FlipRing-ko-pdf-error-history.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/internal-motion-final-gui/gui/Studio-en-workspace.png`
 
 **크기·SHA256:** 1280×840 · 81,380 B<br>`28ae75b3ca44d3007991f6c28fc2c68c9eb55f13336ee112dbb6f190a5f56946`
-

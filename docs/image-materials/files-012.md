@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 12
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [1b8bcfe22cad_en-page-4.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/1b8bcfe22cad_en-page-4.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/studio-gui/Fluid-live-message-buttons.png`<br>`work/studio-gui-final/Fluid-live-message-buttons.png`<br>`work/studio-gui-fixed/Fluid-live-message-buttons.png`<br>`work/studio-wheel-route-repair6/gui/Fluid-live-message-buttons.png`
 
 **크기·SHA256:** 198×86 · 3,474 B<br>`05652da49fb192ed70f76c764db1b8ad480588fcf7b180126f425a4b438e15d8`
-

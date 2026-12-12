@@ -1,21 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="flipring-project"></a>
-<h1 align="center" id="project-title">FlipRing Project</h1>
-<p align="center">로컬 파일 변환과 PDF 편집, 문자 인식을 한 작업 화면에 모았습니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=FlipRing-File-Converter-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">FlipRing Project</h1>
+<p>로컬 파일 변환과 PDF 편집, 문자 인식을 한 작업 화면에 모았습니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=FlipRing-File-Converter-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="-flipring-project"></a>
 
-
 파일 변환과 PDF 편집·OCR을 한 화면에서 처리하는 Windows 앱입니다.
 
 <!-- project-levels:start -->
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1.15.0 · 간단한 화면과 실제 결과 미리보기
 
@@ -25,24 +21,17 @@
 
 [차수 설명](docs/versions/1.15.0.md) · [소스](history/1.15.0/소스/) · [직전 전체 비교](docs/revision-audit/1.15.0.md) · [사용·제한](docs/1.15-사용안내.md) · [실제 배포 확인](docs/1.15.0_배포확인.md)
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 1.14.0 · 화면 간격과 Rust 테마 엔진
 
 기존 작업 흐름을 유지하면서 내부 화면의 간격·글꼴·조작 상태를 통일합니다. 앱 기동과 테마 변경에서 Rust가 현재 팔레트의 Qt 스타일을 생성합니다. 두 테마의 Qt 소스 검사와 설정 저장을 확인했으며, 마우스 진입 강조를 낮추고 즉시 이탈 시 중지하도록 보완했습니다. Windows 재설치와 실제 이미지·문서 변환을 확인했습니다. [확인 범위와 남은 제한](docs/1.14.0_배포확인.md)을 함께 안내합니다.
 
 [차수 설명](docs/versions/1.14.0.md) · [소스](history/1.14.0/소스/) · [1.13과 전체 비교](docs/revision-audit/1.14.0.md) · [현재 확인 범위](docs/1.14.0_배포확인.md)
 
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 1.13.0 · 작업 완성도 확장
 
 전후 비교·호환 안내·선택 메타데이터 정리와 작업 복구를 확장했습니다. 실행 파일·설치 파일·전체 소스 ZIP을 빌드하고 구성 파일을 대조했습니다. Windows 설치와 설치 파일 전체 대조, 새 배포 실행본의 기동을 확인했습니다. 실제 탐색기의 Shift 드래그로 PNG·PDF 생성과 원본 보존·중앙 취소를 확인했습니다. 파일 선택창·PDF·OCR·검토 도구의 라이트·다크 화면과 모션도 사용자 직접 확인을 마쳤습니다. [배포 확인 범위](docs/1.13.0_배포확인.md)를 별도로 안내합니다.
 
 [차수 설명](docs/versions/1.13.0.md) · [소스](history/1.13.0/소스/) · [직전 비교](docs/revision-audit/1.13.0-직전비교.md) · [최종 공개 소스 동기화 비교](docs/revision-audit/1.13.0-최종동기화.md)
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1.12.1 · 문서 입력 보완
 
@@ -54,21 +43,13 @@
 
 Pandoc 3.13에서 3.14로의 설치·재탐지는 실제 설치 백엔드에서 종료 코드 0으로 확인했습니다. 앱 설치 버튼 클릭 시험과는 구분합니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 1.12.0 · 빠른 작업과 라이트·다크 테마
-
-
 
 **저장한 변환 설정을 Shift 드래그로 바로 실행합니다.**
 
 폴더 구조를 유지한 일괄 변환, 목표 용량과 전후 비교, 대기열·결과 정리·되돌리기를 추가했습니다. 화면 테마는 라이트·다크·시스템을 저장하며 외부 도구는 앱의 설치 버튼으로 설치합니다.
 
-
-
 [1.12 사용법과 50가지 개선](docs/versions/1.12.0.md) · [설치 파일과 전체 소스](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.12.0)
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 읽는 수준 선택
 
@@ -82,8 +63,6 @@ Pandoc 3.13에서 3.14로의 설치·재탐지는 실제 설치 백엔드에서 
 
 모든 안내는 같은 프로젝트와 전체 차수를 다룹니다. 기존 상세 본문은 아래에 계속 보존합니다.
 <!-- project-levels:end -->
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1.11.0 · 간단한 기본 화면과 문서 변환
 
@@ -109,7 +88,6 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 
 [1.10 개발 이력](docs/versions/1.10.0.md) · [1.11 실제 검사](docs/versions/1.11.0.md) · [전체 소스](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/download/v1.11.0/FlipRing-1.11.0-Source.zip)
 
-
 **기술 분류:** 데스크톱 소프트웨어 › Qt·문서 처리 › 파일 변환·PDF·OCR
 
 `Python`
@@ -126,8 +104,6 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 <a name="implementation-details"></a>
 
 <a name="-파일-선택부터-결과-보존까지"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 파일 선택부터 결과 보존까지
 
@@ -161,13 +137,10 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 
 [각 차수의 코드·조건·관측·전체 비교](docs/REVISION_INDEX.md)
 
-
 <a name="overview"></a>
 
 <a name="latest-changes"></a>
 <a name="-최신차수에서-달라진-점"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신차수에서 달라진 점
 
@@ -195,7 +168,6 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 
 </div>
 
-
 [영어 작업 공간](assets/screenshots/1.9.0/workspace-en.png)도 같은 파일 선택·작업 단계·주요 옵션을 제공합니다. 아래 움직임은 실제 작업 상태를 따라 파일 카드와 완료 표시가 변하는 Qt 영역을 기록한 것입니다. 정지 이미지를 기능 화면으로 붙인 구성이 아닙니다.
 
 <div align="center">
@@ -203,7 +175,6 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 ![실제 작업 신호에 연결된 파일 카드와 완료 모션](assets/screenshots/1.9.0/actual-workflow.gif)
 
 </div>
-
 
 **화면 자료는 Qt 가상 화면에서 만든 앱 렌더입니다.**
 
@@ -242,7 +213,6 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 - 입력·도우미·쓰기·공간 점검, 별도 설정 화면과 저장되는 모션 줄이기를 제공합니다.
 - 기존 Shift 원형 메뉴, 원본 보존, PDF·한영 OCR, 언어 설정과 기록의 탐색기 선택을 유지합니다.
 - [1.7 변경과 검증 범위](docs/versions/1.7.0.md) · [사용 방법과 검사 재현](소스/1.7-새기능안내.md)
-
 
 **기본 구조** — 원형 메뉴·트레이와 변환·PDF 처리
 
@@ -284,17 +254,13 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 
 </div>
 
-
 **1160×820 논리 픽셀에서 생성한 Qt 자체 정지 렌더입니다.**
 
 실제 Windows 화면 캡처·모니터 배율 변경이나 프레임 속도 증거와 구분합니다. 아래 기존 구성 자료는 이전 보존 버전의 설명도 포함합니다.
 
-
 <a name="input-processing-output"></a>
 
 <a name="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -304,14 +270,11 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 | **처리** | PySide6 UI, 변환 엔진·외부 도구, 페이지 편집·Tesseract OCR |
 | **출력** | 새 형식 파일·편집 PDF·인식 문서 |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 프로젝트 소개
 
@@ -343,8 +306,6 @@ flowchart LR
 
 <a name="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 ```text
@@ -375,8 +336,6 @@ flowchart LR
 
 <a name="-주요-기술과-처리-방식"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 기술과 처리 방식
 
 **파일 종류에 따라 처리 도구가 달라집니다.**
@@ -403,7 +362,7 @@ Pillow·pi-heif는 이미지, pypdfium2·pypdf는 PDF 읽기와 편집, python-d
 
 ### 화면과 기록
 
-**화면은 PySide6와 QPainter로 그리며 앱 전용 SUIT Regular·Medium·SemiBold 글꼴을 읽습니다.**
+화면은 PySide6와 QPainter로 그리며 앱 전용 SUIT Regular·Medium·SemiBold 글꼴을 읽습니다.
 
 버튼·선택·상태 피드백은 유한 애니메이션이며 숨긴 화면에서는 멈춥니다. 도구팁은 파일명과 오류를 일반 텍스트로 표시합니다.
 
@@ -430,8 +389,6 @@ Pillow·pi-heif는 이미지, pypdfium2·pypdf는 PDF 읽기와 편집, python-d
 <a name="quick-start"></a>
 
 <a name="-빠른-시작"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빠른 시작
 
@@ -469,8 +426,6 @@ Copy-Item -LiteralPath ".\rust\astryx-theme\target\release\astryx-theme.exe" -De
 
 <a name="-입출력과-도구-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입출력과 도구 구성
 
 | 작업 | 사용 도구·입력 |
@@ -504,8 +459,6 @@ Windows 글꼴·운영 체제 API와 선택한 기능의 실행 파일이 필요
 
 <a name="️-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
@@ -531,8 +484,6 @@ Windows 글꼴·운영 체제 API와 선택한 기능의 실행 파일이 필요
 
 <!-- apps-revision-audit -->
 <a name="-모든-차수보관본과-전체-차이"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 모든 차수·보관본과 전체 차이
 
@@ -565,11 +516,8 @@ Windows 글꼴·운영 체제 API와 선택한 기능의 실행 파일이 필요
 | **현행소스** | 원격 726 기준: [자료 폴더](%EC%86%8C%EC%8A%A4)<br>현재 후보: [폴더](소스/) | 원격 726 기준: [상세 설명](docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>현재 후보: [설명](docs/revision-audit/현행소스.md)<br>원격 726 기준: [전체 비교·범위](docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>현재 후보: [전체 비교](docs/revision-audit/현행소스.md) |
 | **고유 작업 코드·문서** | [자료 폴더](%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [상세 설명](docs/SOURCE_MATERIALS.md)<br>[전체 비교·범위](docs/2026-11-02_%EA%B3%B5%EA%B0%9C%EB%B0%98%EC%98%81%EC%9E%AC%EA%B0%9C%EA%B2%80%EC%A6%9D.md) |
 
-
 <!-- flipring-supported-input -->
 <a name="-hwphwpx-지원-범위"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## HWP·HWPX 지원 범위
 
@@ -599,7 +547,6 @@ HWP 5 문서와 HWPX의 실제 검사 범위, 지원하지 않는 초기 Excel 2
 
 입력 분류 코드의 직접 확인이며 실제 HWP 문서 변환 시험은 실행하지 않았습니다.
 
-
 </details>
 
 <a name="️-차수별-화면과-검증-이미지"></a>
@@ -607,4 +554,3 @@ HWP 5 문서와 HWPX의 실제 검사 범위, 지원하지 않는 초기 Excel 2
 ### 차수별 화면과 검증 이미지
 
 [원문 이미지·차수별 출처·파일 해시](docs/IMAGE_MATERIALS.md)에서 화면과 합성 테스트 입력을 확인할 수 있습니다.
-

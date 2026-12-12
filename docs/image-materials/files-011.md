@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 11
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [c051049af65d_en-picker-False.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/c051049af65d_en-picker-False.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/responsive-layout-20261030/render-200-repair24/en-message.png`
 
 **크기·SHA256:** 1000×564 · 23,863 B<br>`abe315488f82646ee85580c2b3a911fdecf3611367935862ebb978db8a3e23ec`
-

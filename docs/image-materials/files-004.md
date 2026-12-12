@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 4
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [6beddf7ac561_한글 입력 공백 7.bmp](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/6beddf7ac561_%ED%95%9C%EA%B8%80%20%EC%9E%85%EB%A0%A5%20%EA%B3%B5%EB%B0%B1%207.bmp)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/fluid-combo-final/FlipRing-en-pdf-panel.png`<br>`work/fluid-final-gui/FlipRing-en-pdf-panel.png`<br>`work/fluid-ready-gui/FlipRing-en-pdf-panel.png`<br>`work/tab-clean-gui/FlipRing-en-pdf-panel.png`
 
 **크기·SHA256:** 460×600 · 17,897 B<br>`d050b9d59d776c616c2e26c1caeffe6cee14358bc5eaede03480d22646e16aa1`
-

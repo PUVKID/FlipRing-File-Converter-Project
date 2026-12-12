@@ -1,13 +1,8 @@
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 1.14.0 · 화면 간격과 Rust 테마 엔진
 
 기존 작업 흐름을 유지하면서 내부 화면의 간격·글꼴·조작 상태를 통일합니다. 앱 기동과 테마 변경에서 Rust가 현재 팔레트의 Qt 스타일을 생성합니다. 두 테마의 Qt 소스 검사와 설정 저장을 확인했으며, 마우스 진입 강조를 낮추고 즉시 이탈 시 중지하도록 보완했습니다. Windows 재설치와 실제 이미지·문서 변환을 확인했습니다. [확인 범위와 남은 제한](docs/1.14.0_배포확인.md)을 함께 안내합니다.
 
 [차수 설명](docs/versions/1.14.0.md) · [소스](history/1.14.0/소스/) · [1.13과 전체 비교](docs/revision-audit/1.14.0.md)
-
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1.13.0 · 작업 복구와 문서 검토
 
@@ -19,23 +14,15 @@
 
 [기능·사용법·지원 한계](docs/versions/1.13.0.md) · [실제 1.12.1 직전 전체 비교](docs/revision-audit/1.13.0-직전비교.md) · [최종 공개 소스 동기화 비교](docs/revision-audit/1.13.0-최종동기화.md) · [배포 확인 범위와 파일 해시](docs/1.13.0_배포확인.md)
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 1.12.1 · 문서 입력 보완
 
 ABW의 안전한 DTD 처리, DIF 인코딩 정규화, HWP·HWPX 전체 그림의 마지막 줄 보존, 프리셋 간격과 화면 검사 계약을 보완했습니다. 전체 그림과 부분 자르기는 각 두 형식에서 픽셀을 비교했습니다. [상세와 확인 범위](docs/versions/1.12.1.md) · [직전 전체 비교](docs/revision-audit/1.12.1.md)
 
 LEVEL 본문·차수·분할 본문의 표를 정리하고 공개 원본 사본 48개의 고정 이름을 복구했습니다. 표 행 빈 줄 65개와 실제 배포 상태도 보완했습니다. [문서 변경 범위와 파일 목록](docs/2026-11-25_문서와배포자료보완.md)에서 제품 비교와 구분해 확인할 수 있습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 1.12.0 · 빠른 작업과 라이트·다크 테마
 
-
-
 빠른 작업·전후 비교·폴더 변환·목표 용량·대기열·결과 정리·실행 전 점검과 원형 메뉴 연결을 추가했습니다. 전체 내부 테마와 도구 설치를 통일하고 변경부 검사·새 빌드·설치 기동을 확인했습니다. [사용법·확인 범위·50개 항목](docs/versions/1.12.0.md) · [실제 전체 비교](docs/revision-audit/1.12.0.md)
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## ✨ 1.11.0 · 간단한 기본 화면과 문서 변환
 
@@ -63,8 +50,6 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 
 # 변경 기록
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-30 · 1.7.0 작업 흐름 확장
 
 - 이미지 비교 미리보기, 프리셋, 파일별 큐·실패 재시도·취소와 사전 점검을 추가했습니다.
@@ -72,15 +57,9 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 기능 변경과 검사 구조 변경을 구분하고, 이전 소스와 실패 기록을 보존했습니다.
 - 구체적인 실행 결과·제약·이전 버전과의 차이는 [1.7 검증 안내](docs/versions/1.7.0.md)에 기록합니다.
 
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-28 · 소개와 연구 자료 정리
 
 - 프로젝트 소개와 차수 설명을 연구·개발 내용 중심으로 다듬었습니다.
-
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2026-10-28 · 이모지와 핵심 정보 중심의 소개
 
@@ -88,14 +67,10 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 논문 도표는 필요한 경우 직접 열어볼 수 있는 자료 링크로 보존했습니다.
 - 연구 설명·차수별 비교와 원고·코드 원본은 유지했습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-28 · 짧은 프로젝트명과 소개
 
 - 첫 화면의 프로젝트명을 간결한 영문 이름으로, 소개를 핵심 한 문장으로 정리했습니다.
 - 상세 차수 비교와 논문·코드 설명, 기존 예시 이미지는 유지했습니다.
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2026-10-28 · 차수별 안내와 구성 설명
 
@@ -104,14 +79,10 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 기존 예시·원본 파일·기존 수량 집계는 보존하며 폴더 포장 차이와 기능 차이를 구분했습니다.
 - 검토 범위는 소스·문서 대조입니다. 앱·게임·변환·외부 서비스 실행 결과를 새로 주장하지 않습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-28 · 소개와 읽기 흐름 정리
 
 - 프로젝트 소개에 사용 맥락을 더하고 제목과 소제목을 읽기 쉽게 정리했습니다.
 - 기존 구현 설명과 실행 조건, 차수별 기록을 유지했습니다.
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2026-10-26 · 기술 분류와 예시 자료 안내
 
@@ -119,17 +90,11 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 공개 가능한 논문 도표·기존 화면·코드 설명 자료를 미리보기로 연결합니다.
 - 연구 코드와 원고의 내용은 변경하지 않았으며 새 학습·앱 실행 결과로 소개하지 않습니다.
 
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-26 · 연구 주제와 최종 문서 통합
 
 - 영문 제목 `FlipRing-File-Converter-Project`와 한글 주제를 실제 코드·연구 내용에 맞춰 정리했습니다.
 - README에 구현 흐름·차수별 차이·실행 조건을 반영하고, 현재 공개 파일을 기준으로 버 전 표를 다시 집계했습니다.
 - 문서와 파일 구성의 검토이며 앱 실행·재학습·실험 성능 재현을 수행한 변경은 아닙니다.
-
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2026-10-26 · 최초 공개 사본 준비
 
@@ -139,8 +104,6 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 각 차수의 파일 SHA-256 비교를 [버전 기록](docs/VERSIONS.md)에 남겼습니다.
 - 원본 코드의 기능은 이번 업로드 작업으로 수정하지 않았습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-26 — 프로젝트 문서 정리
 
 - 실제 주제에 맞춰 저장소 이름과 소개를 정리했습니다.
@@ -148,16 +111,11 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 코드 차수는 보존했고, 공개 권한을 확인하지 못한 논문·개인 자료는 추가하지 않았습니다.
 - 문서 링크·UTF-8·게시 파일 일치는 검사하며, 대형 앱 전체 실행이나 실험 재현 완료를 의미하지 않습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-26 · 코드 분석과 공개 자료 보강
 
 - 실제 소스 전체 검토를 바탕으로 입력·큐·취소·종료와 외부 변환 도구의 조건을 문서에 보강했습니다.
 - PyInstaller가 생성한 모듈 교차 참조 보고서 1개를 공개 파일에서 제외했습니다. 원본 자료는 보존합니다.
 - 앱·빌드·학습의 새 실행 결과를 문서 검토 결과와 구분합니다.
-
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2026-10-30 · 차수별 공개 사본 대조
 
@@ -165,9 +123,6 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 - 공개 사본에 파일 59개를 추가하고 0개를 갱신했습니다.
 - **반영 차수**: `기본` 59개.
 - 원본 기능을 변경하지 않았으며 기존 공개 문서와 이전 차수를 보존했습니다. 노트북 출력과 실행 메타데이터는 공개 사본에서 제거했습니다.
-
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2026-10-30 · 보존 버전의 가시성과 비교 범위 정정
 
@@ -183,13 +138,9 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 
 [공개 사본의 개인 표시·경로 정리와 보존 범위](docs/PRIVACY_PUBLIC_COPY.md) · [변경 기록](docs/changes/2026-10-30-%EA%B0%9C%EC%9D%B8%ED%91%9C%EC%8B%9C%EC%99%80%EA%B2%BD%EB%A1%9C%EC%A0%95%EB%A6%AC.md)
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-11-02 · 1.9.0 작업 공간 확장
 
 [실제 변경과 검사 결과](docs/versions/1.9.0.md) · [주석·공백 포함 전체 비교](docs/revision-audit/1.9.0.md)
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1.15.0
 

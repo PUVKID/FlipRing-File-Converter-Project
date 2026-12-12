@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 9
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [3e67c9906f2f_Fluid-en-settings.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/3e67c9906f2f_Fluid-en-settings.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/responsive-layout-20261030/render-100-repair23/en-page-0.png`<br>`work/responsive-layout-20261030/render-100-repair24/en-page-0.png`
 
 **크기·SHA256:** 1160×820 · 39,627 B<br>`19e4f8d48b5248d824973fa4abadb7069d085113ba66c48905098d4393c83db2`
-

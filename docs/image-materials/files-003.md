@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 3
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [d868ec2fb7f6_Internal-picker-files-middle.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/d868ec2fb7f6_Internal-picker-files-middle.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/enhancement-20261030/matrix-test/run-[비공개식별자]/fixtures/한글 입력 공백 6.webp`<br>`work/enhancement-20261030/matrix-test/run-[비공개식별자]/fixtures/한글 입력 공백 6.webp`<br>`work/enhancement-20261030/matrix-test/run-[비공개식별자]/fixtures/한글 입력 공백 6.webp`
 
 **크기·SHA256:** 48×36 · 86 B<br>`412dd8a1fb28e8eb3ecd34fa2a11f460d45f6cf67169e6c6d8b9e41c6b34cf76`
-

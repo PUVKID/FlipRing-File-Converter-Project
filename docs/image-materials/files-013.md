@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 13
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [77d72cdbad39_Fluid-tab-complete-clean.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/77d72cdbad39_Fluid-tab-complete-clean.png)
 
@@ -485,4 +481,3 @@
 **원본 차수·경로:** `work/실제시험/플립링17/페이지순서-시험 (png)/페이지순서-시험-3.png`
 
 **크기·SHA256:** 1191×1684 · 22,618 B<br>`152f9377e106dbee0e5f0d5ec937a056fb24a1f924dbabd75ea335b44de51091`
-

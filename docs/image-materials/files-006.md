@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 6
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [92ec7af02bea_Studio-ko-ocr-fixed-controls.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/92ec7af02bea_Studio-ko-ocr-fixed-controls.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `work/release-validation/489bf0a7b8de4ce8bfa684f7551cae26/gui-50-69/Fluid-combo-final-settings.png`
 
 **크기·SHA256:** 1160×820 · 49,181 B<br>`f6452aad73fc0feb44bf848657f52e7c8e383421ad3ad2231242e4151df48c24`
-
