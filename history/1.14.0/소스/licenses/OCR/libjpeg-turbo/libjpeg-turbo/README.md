@@ -166,6 +166,12 @@ supported and which aren't.
 
 ### Support for libjpeg v7 and v8 Features
 
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](../../../../../../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=FlipRing-File-Converter-Project&view=doc&file=history%2F1.14.0%2F%EC%86%8C%EC%8A%A4%2Flicenses%2FOCR%2Flibjpeg-turbo%2Flibjpeg-turbo%2FREADME.md)
+
+<!-- portfolio-doc-nav:end -->
+
 #### Fully supported
 
 - **libjpeg API: IDCT scaling extensions in decompressor**<br>

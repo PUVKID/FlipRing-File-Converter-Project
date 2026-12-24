@@ -1,5 +1,11 @@
 ## 1.14.0 · 화면 간격과 Rust 테마 엔진
 
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=FlipRing-File-Converter-Project&view=doc&file=CHANGELOG.md)
+
+<!-- portfolio-doc-nav:end -->
+
 기존 작업 흐름을 유지하면서 내부 화면의 간격·글꼴·조작 상태를 통일합니다. 앱 기동과 테마 변경에서 Rust가 현재 팔레트의 Qt 스타일을 생성합니다. 두 테마의 Qt 소스 검사와 설정 저장을 확인했으며, 마우스 진입 강조를 낮추고 즉시 이탈 시 중지하도록 보완했습니다. Windows 재설치와 실제 이미지·문서 변환을 확인했습니다. [확인 범위와 남은 제한](docs/1.14.0_배포확인.md)을 함께 안내합니다.
 
 [차수 설명](docs/versions/1.14.0.md) · [소스](history/1.14.0/소스/) · [1.13과 전체 비교](docs/revision-audit/1.14.0.md)

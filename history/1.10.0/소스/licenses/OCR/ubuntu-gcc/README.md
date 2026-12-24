@@ -1,5 +1,11 @@
 # GCC 런타임의 라이선스와 상응 소스
 
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](../../../../../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=FlipRing-File-Converter-Project&view=doc&file=history%2F1.10.0%2F%EC%86%8C%EC%8A%A4%2Flicenses%2FOCR%2Fubuntu-gcc%2FREADME.md)
+
+<!-- portfolio-doc-nav:end -->
+
 확인일: 2026-10-21. 이 폴더 이름의 `ubuntu-gcc`는 초기 조사 분류이며, 최종 확인된 두 DLL의 실제 일치 패키지는 **Debian**입니다. 폴더명으로 Ubuntu 패키지라고 판단하지 마세요.
 
 ## 배포 DLL과 정확히 일치한 원본 패키지
