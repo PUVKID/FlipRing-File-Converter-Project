@@ -8,8 +8,25 @@
 
 # FlipRing · Level 2 — Explorer
 
-The input format determines the available tools.
+## Follow the conversion
 
-A scanned page needs text recognition before its text can be edited.
+| Stage | What happens |
+| --- | --- |
+| Input and format | The source type determines which conversions and external helpers are available. Selecting a file inside the app adds it to the work list. Explorer Shift-drag is a separate radial-menu entry point. |
+| Preview | FlipRing runs the same conversion engine on a temporary copy of one file up to 128 MiB. Images and PDFs can show a visual result when a renderer is available. Other formats show generated-file information and size. |
+| Final save | Run conversion after reviewing the output format and warnings. Preview files are temporary. The source and existing outputs remain intact. |
 
-[Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
+## Read format warnings
+
+A scanned page without selectable text needs OCR before you can work with recognized text. Read the result against the original scan. Changing formats can also remove properties the destination cannot represent, such as transparency in JPEG or formulas, formatting, and additional sheets in CSV. The [1.15.0 format and preview notes](../../../docs/versions/1.15.0.md#user-content-reading-level-2) explain which warnings the app displays.
+
+## Read earlier versions
+
+| Version | What changed |
+| --- | --- |
+| [1.12.0](../../../docs/versions/1.12.0.md) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
+| [1.13.0](../../../docs/versions/1.13.0.md) | Before/after comparison, compatibility guidance, and more recovery options. |
+| [1.14.0](../../../docs/versions/1.14.0.md) | Spacing and control states, with a Rust-generated Qt style. |
+| [1.15.0, same level](../../../docs/versions/1.15.0.md#user-content-reading-level-2) | Simpler navigation and real conversion previews. |
+
+[English project guide and earlier versions](../../README.md) · [한국어](../../../docs/읽기안내/레벨2.md)

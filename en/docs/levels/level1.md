@@ -8,10 +8,28 @@
 
 # FlipRing · Level 1 — Beginner
 
-Choose a file, select a conversion and inspect the result without losing the original.
+## Convert your first file
 
-<div align="center">
+Open **Convert**, choose a file and select the output format. In 1.15.0, choosing a file inside the app adds it to the work list so you can review the format before converting. Run the conversion to create a new result beside the source. The app preserves the source and any existing output files.
 
-[Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
+Use **Preview result** before saving when you want to check the appearance or see the actual output size. Preview is temporary. Run the conversion separately to save the result.
 
-</div>
+| I want to… | Where to begin |
+| --- | --- |
+| Change an image or document format | **Convert** |
+| Work with PDF pages or read text from a scan | **PDF/OCR** |
+| Find a previous task | **History** |
+| Change the language, theme, or motion settings | **Settings** |
+
+Look under **More tools** for the workspace, quick actions, external helpers and app information. See the [Windows release](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0) and the [bilingual usage guide](../../../docs/1.15-사용안내.md#english).
+
+## Read earlier versions
+
+| Version | What changed |
+| --- | --- |
+| [1.12.0](../../../docs/versions/1.12.0.md) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
+| [1.13.0](../../../docs/versions/1.13.0.md) | Before/after comparison, compatibility guidance, and more recovery options. |
+| [1.14.0](../../../docs/versions/1.14.0.md) | Spacing and control states, with a Rust-generated Qt style. |
+| [1.15.0, same level](../../../docs/versions/1.15.0.md#user-content-reading-level-1) | Simpler navigation and real conversion previews. |
+
+[English project guide and earlier versions](../../README.md) · [한국어](../../../docs/읽기안내/레벨1.md)

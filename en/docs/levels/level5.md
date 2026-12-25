@@ -8,8 +8,29 @@
 
 # FlipRing · Level 5 — Expert
 
-Compare fonts, page geometry, embedded images and text extraction across formats.
+## Match claims to the evidence
 
-A file that opens can still have layout changes.
+| 1.15.0 check | What it supports |
+| --- | --- |
+| Core and Qt checks | The tested preview and recovery cases passed in the recorded setup. |
+| Offscreen captures | Layout was observed across two themes and ten screens. Physical input has separate evidence. |
+| Build and installation | Preparation, freezing, PyInstaller, Inno Setup and packaging completed. The installed build matched all 1,232 distributed files by size and SHA-256. |
+| Actual installed GUI | One RGBA PNG-to-JPG case exercised selection, preview, transparency warning, close and save. The source hash was preserved. |
+| Physical Explorer Shift/OLE | This was not rerun on the 1.15.0 installation. Earlier checks belong to their original versions. |
 
-[Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+## Assess output fidelity
+
+Check selectable text, fonts, page geometry and embedded images independently. A document can open and still have layout changes. HWP5 saving remains experimental, and complex documents or OCR need comparison against the source. The 1.15.0 deployment record states that the distribution has no code-signing certificate. A matching SHA-256 compares file bytes and does not attest to a code signature.
+
+Use the [deployment record and published digest list](../../../docs/1.15.0_배포확인.md) when citing these results.
+
+## Read earlier versions
+
+| Version | What changed |
+| --- | --- |
+| [1.12.0](../../../docs/versions/1.12.0.md) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
+| [1.13.0](../../../docs/versions/1.13.0.md) | Before/after comparison, compatibility guidance, and more recovery options. |
+| [1.14.0](../../../docs/versions/1.14.0.md) | Spacing and control states, with a Rust-generated Qt style. |
+| [1.15.0, same level](../../../docs/versions/1.15.0.md#user-content-reading-level-5) | Simpler navigation and real conversion previews. |
+
+[English project guide and earlier versions](../../README.md) · [한국어](../../../docs/읽기안내/레벨5.md)

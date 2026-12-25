@@ -8,8 +8,24 @@
 
 # FlipRing · Level 3 — Practitioner
 
-**Try a copy of a short document.**
+## Run a repeatable check
 
-Check the preview, output folder, page count and text selection after conversion.
+1. Record the installed version, source filename and exact target format. Choose a small sample with one visible property to check, such as a transparent PNG or a short PDF with a distinctive page order.
+2. Preview one file. Record what FlipRing rendered or whether the preview reported only generated-file details. For PNG to JPEG, look for the transparency warning.
+3. Close the preview, then run the actual conversion. Open the saved file and confirm its format, page count or image appearance as appropriate.
+4. Confirm the original is still present and unchanged. For OCR, compare the recognized text with the source. For document conversion, also check line breaks, fonts and embedded images that matter to the sample.
 
-[Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
+## Compare your result with the release check
+
+The installed 1.15.0 build was tested through file selection, RGBA PNG-to-JPG preview, closing the preview, and final save. The sample preview warned about JPEG and transparency loss, and the source hash was unchanged. Physical Explorer Shift/OLE drag was outside that installed-build check. See [the actual deployment checks](../../../docs/1.15.0_배포확인.md) for the separate build, installation and input evidence.
+
+## Read earlier versions
+
+| Version | What changed |
+| --- | --- |
+| [1.12.0](../../../docs/versions/1.12.0.md) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
+| [1.13.0](../../../docs/versions/1.13.0.md) | Before/after comparison, compatibility guidance, and more recovery options. |
+| [1.14.0](../../../docs/versions/1.14.0.md) | Spacing and control states, with a Rust-generated Qt style. |
+| [1.15.0, same level](../../../docs/versions/1.15.0.md#user-content-reading-level-3) | Simpler navigation and real conversion previews. |
+
+[English project guide and earlier versions](../../README.md) · [한국어](../../../docs/읽기안내/레벨3.md)

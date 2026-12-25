@@ -8,8 +8,26 @@
 
 # FlipRing · Level 4 — Advanced
 
-Trace the conversion backend separately from the preview.
+## Trace preview, saving and cancellation
 
-Check how failures, missing dependencies and existing output names are handled.
+| Boundary | What to inspect |
+| --- | --- |
+| Input path | File selection in the app populates the work list. Explorer Shift-drag uses the radial workflow. Test these entry points separately. |
+| Preview and final conversion | Preview uses the same engine on a temporary copy, within the one-file and 128 MiB limits. A changed source invalidates the preview. Final conversion is a separate save action. |
+| Cancellation and cleanup | After 60 seconds the app requests cancellation. Keep resources owned until the running worker finishes. Closing the preview can then remove the temporary result. |
+| Failure handling | Confirm that the recovery action follows the reported cause. A source file named like FFmpeg should not be treated as a missing tool. A Python DLL conflict calls for a configuration check. |
 
-[Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
+## Keep the theme path separate
+
+Since 1.14.0, a bundled Rust program generates Qt style rules during startup or theme changes. The theme path is separate from the conversion engine. See [1.14.0 implementation notes](../../../docs/versions/1.14.0.md#user-content-reading-level-4) and the [1.15.0 full source comparison](../../../docs/revision-audit/1.15.0.md) when diagnosing changes in behavior.
+
+## Read earlier versions
+
+| Version | What changed |
+| --- | --- |
+| [1.12.0](../../../docs/versions/1.12.0.md) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
+| [1.13.0](../../../docs/versions/1.13.0.md) | Before/after comparison, compatibility guidance, and more recovery options. |
+| [1.14.0](../../../docs/versions/1.14.0.md) | Spacing and control states, with a Rust-generated Qt style. |
+| [1.15.0, same level](../../../docs/versions/1.15.0.md#user-content-reading-level-4) | Simpler navigation and real conversion previews. |
+
+[English project guide and earlier versions](../../README.md) · [한국어](../../../docs/읽기안내/레벨4.md)
