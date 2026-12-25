@@ -199,9 +199,11 @@ Partial copies from before screen changes are not independent installers; first 
 
 <a id="최신차수에서-달라진-점"></a>
 
-## What changed in the latest revision
+<a id="what-changed-in-the-latest-revision"></a>
 
-Actual 1.11.0 checks and distribution configuration are linked in the new guidance above.
+## Historical 1.9.0 workspace and 1.11.0 validation records
+
+See the [1.11.0 validation and distribution notes](../docs/versions/1.11.0.md) and the [published 1.15.0 release](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0).
 
 Below are screens and usage examples from the earlier 1.9.0 public baseline.
 
@@ -251,7 +253,7 @@ This repository preserves product source, testing tools, guides, existing public
 
 [1.9 detailed records (Korean source)](../docs/versions/1.9.0.md) link actual installer checks, sizes, and hashes. [Existing regression tools (Korean source)](../tools19/regression19.py) and [new check tools (Korean source)](../tools19/new_suites19.py) operate against `소스/` in a repository with the runtime environment prepared.
 
-The automatically generated `FlipRing.spec`/`installer.iss` from earlier versions remaining in current public source are removed after comparison with baseline originals.
+For the 1.9.0 public baseline, the older generated `FlipRing.spec` and `installer.iss` were removed after comparison with the originals.
 
 The new `build.py` regenerates them for the actual build paths, so separately preserved older settings are not used for the new version.
 
@@ -295,7 +297,7 @@ Connects file conversion and PDF processing around a radial menu and task queues
 
 - studio_ui/ui_motion compose screens and finite animations. Recent history retains up to 200 inputs/outputs/errors and may contain operational file paths.
 
-[Latest materials in detail (Korean source)](../docs/versions/%EA%B8%B0%EB%B3%B8.md) · [Semantic comparison of all revisions (Korean source)](../docs/VERSIONS.md)
+[Core structure guide (Korean)](../docs/versions/%EA%B8%B0%EB%B3%B8.md) · [Semantic comparison of all revisions (Korean source)](../docs/VERSIONS.md)
 
 <a id="확인된-전체-버전과-보존-기준본"></a>
 
@@ -702,7 +704,7 @@ The following paragraphs record classification when the [public source at fixed 
 
 “Current” in the quoted record refers to that commit's state.
 
-The current 1.11.0 support scope follows the guidance above.
+The 1.11.0 support scope follows the historical guidance above.
 
 The `TABLE` in the then-current `소스/engine.py` has no HWP/HWPX entries. `classify()` rejects extensions outside the list as unsupported, so HWP/HWPX → PDF was not supported at that point. Installing LibreOffice alone did not connect these inputs to this app.
 

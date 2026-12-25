@@ -152,9 +152,11 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 <a name="latest-changes"></a>
 <a name="-최신차수에서-달라진-점"></a>
 
-## 최신차수에서 달라진 점
+<a id="최신차수에서-달라진-점"></a>
 
-**1.11.0의 실제 검사와 배포 구성은 위의 새 안내에 연결했습니다.**
+## 이전 1.9.0 작업 공간과 1.11.0 검증 기록
+
+[1.11.0 당시 검사와 배포 구성](docs/versions/1.11.0.md)과 [1.15.0 공개 배포](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0)를 각각 확인할 수 있습니다.
 
 아래는 앞선 1.9.0 공개 기준의 화면·사용 예입니다.
 
@@ -233,7 +235,7 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 - pdf_tools와 pdf_panel은 페이지 추출·삭제·회전·압축·OCR 출력 옵션을 처리합니다. PDF 결과는 배타적 생성으로 덮어 쓰기를 피하며 OCR의 행·열은 글자 위치에서 추정합니다.
 - studio_ui·ui_motion은 화면과 유한 애니메이션을 구성합니다. 최근 기록은 입력·출력·오류를 최대 200개 보관하므로 운영 파일 경로를 포함할 수 있습니다.
 
-[최신 자료 자세히 보기](docs/versions/%EA%B8%B0%EB%B3%B8.md) · [전체 차수 의미 비교](docs/VERSIONS.md)
+[기본 구조 안내](docs/versions/%EA%B8%B0%EB%B3%B8.md) · [전체 차수 의미 비교](docs/VERSIONS.md)
 
 ### 확인된 전체 버전과 보존 기준본
 
@@ -551,7 +553,7 @@ HWP 5 문서와 HWPX의 실제 검사 범위, 지원하지 않는 초기 Excel 2
 
 인용문의 “현행”과 “현재”는 그 커밋의 상태를 뜻합니다.
 
-현재 1.11.0의 지원 범위는 위 안내를 따릅니다.
+1.11.0 당시 지원 범위는 위의 1.11.0 안내에 있습니다.
 
 현행 `소스/engine.py`의 `TABLE`에는 HWP·HWPX가 없습니다. `classify()`는 목록 밖 확장자를 지원하지 않는 파일로 거부하므로 현재 HWP·HWPX →PDF는 지원하지 않습니다. LibreOffice 설치만으로 해당 입력이 이 앱에 연결되는 것은 아닙니다.
 
