@@ -26,7 +26,9 @@
 
 <a id="reading-level-1"></a>
 
-## LEVEL 1 - Beginner · 목적부터 결과 확인까지
+<div id="level-1---beginner--목적부터-결과-확인까지"></div>
+
+## 레벨 1 · 입문 · 목적부터 결과 확인까지
 
 [같은 수준 프로젝트](읽기안내/레벨1.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md) · [레벨 1 · 입문](#user-content-reading-level-1) · [레벨 2 · 초급](#user-content-reading-level-2) · [레벨 3 · 중급](#user-content-reading-level-3) · [레벨 4 · 고급](#user-content-reading-level-4) · [레벨 5 · 전문가](#user-content-reading-level-5) · [프로젝트 첫 화면](../README.md)
 
@@ -165,7 +167,9 @@ README는 사용 안내이고 Python 파일은 코드입니다. 검사·복구·
 
 <a id="reading-level-2"></a>
 
-## LEVEL 2 - Explorer · 구성과 처리 관계
+<div id="level-2---explorer--구성과-처리-관계"></div>
+
+## 레벨 2 · 초급 · 구성과 처리 관계
 
 [같은 수준 프로젝트](읽기안내/레벨2.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md) · [레벨 1 · 입문](#user-content-reading-level-1) · [레벨 2 · 초급](#user-content-reading-level-2) · [레벨 3 · 중급](#user-content-reading-level-3) · [레벨 4 · 고급](#user-content-reading-level-4) · [레벨 5 · 전문가](#user-content-reading-level-5) · [프로젝트 첫 화면](../README.md)
 
@@ -302,7 +306,9 @@ PUBLIC_EXCLUSIONS는 원문 보존과 정제 이유를 연결하며, 과거 자�
 
 <a id="reading-level-3"></a>
 
-## LEVEL 3 - Practitioner · 준비·절차·오류 확인
+<div id="level-3---practitioner--준비절차오류-확인"></div>
+
+## 레벨 3 · 중급 · 준비·절차·오류 확인
 
 [같은 수준 프로젝트](읽기안내/레벨3.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md) · [레벨 1 · 입문](#user-content-reading-level-1) · [레벨 2 · 초급](#user-content-reading-level-2) · [레벨 3 · 중급](#user-content-reading-level-3) · [레벨 4 · 고급](#user-content-reading-level-4) · [레벨 5 · 전문가](#user-content-reading-level-5) · [프로젝트 첫 화면](../README.md)
 
@@ -437,7 +443,9 @@ ZIP 항목 대응과 파일명세도 함께 확인하여 공개 제외를 제품
 
 <a id="reading-level-4"></a>
 
-## LEVEL 4 - Advanced · 구현 경계와 변경 영향
+<div id="level-4---advanced--구현-경계와-변경-영향"></div>
+
+## 레벨 4 · 고급 · 구현 경계와 변경 영향
 
 [같은 수준 프로젝트](읽기안내/레벨4.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md) · [레벨 1 · 입문](#user-content-reading-level-1) · [레벨 2 · 초급](#user-content-reading-level-2) · [레벨 3 · 중급](#user-content-reading-level-3) · [레벨 4 · 고급](#user-content-reading-level-4) · [레벨 5 · 전문가](#user-content-reading-level-5) · [프로젝트 첫 화면](../README.md)
 
@@ -572,7 +580,9 @@ README 링크의 존재만으로 개별 파일 완전성을 증명할 수 없으
 
 <a id="reading-level-5"></a>
 
-## LEVEL 5 - Expert
+<div id="level-5---expert"></div>
+
+## 레벨 5 · 전문가
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) · [직전 비교·자료 범위](2026-11-02_%EA%B3%B5%EA%B0%9C%EB%B0%98%EC%98%81%EC%9E%AC%EA%B0%9C%EA%B2%80%EC%A6%9D.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
