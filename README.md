@@ -262,7 +262,7 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 
 <div align="center">
 
-![플립링1.8 설정화면의 Qt 자체 렌더](assets/screenshot-1.8-settings.png)
+![플립링 1.8 설정 화면의 Qt 렌더링](assets/screenshot-1.8-settings.png)
 
 </div>
 
