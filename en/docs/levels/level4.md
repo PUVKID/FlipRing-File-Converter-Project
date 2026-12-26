@@ -13,7 +13,7 @@
 | Boundary | What to inspect |
 | --- | --- |
 | Input path | File selection in the app populates the work list. Explorer Shift-drag uses the radial workflow. Test these entry points separately. |
-| Preview and final conversion | Preview uses the same engine on a temporary copy, within the one-file and 128 MiB limits. A changed source invalidates the preview. Final conversion is a separate save action. |
+| Preview and final conversion | Preview uses the same engine on a temporary copy of one input file up to 128 MiB. The displayed output size is measured from the temporary result. For a folder result, it sums the generated file sizes. A changed source invalidates the preview. Final conversion is a separate save action. |
 | Cancellation and cleanup | After 60 seconds the app requests cancellation. Keep resources owned until the running worker finishes. Closing the preview can then remove the temporary result. |
 | Failure handling | Confirm that the recovery action follows the reported cause. A source file named like FFmpeg should not be treated as a missing tool. A Python DLL conflict calls for a configuration check. |
 

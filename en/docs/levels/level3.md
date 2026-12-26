@@ -11,7 +11,7 @@
 ## Run a repeatable check
 
 1. Record the installed version, source filename and exact target format. Choose a small sample with one visible property to check, such as a transparent PNG or a short PDF with a distinctive page order.
-2. Preview one file. Record what FlipRing rendered or whether the preview reported only generated-file details. For PNG to JPEG, look for the transparency warning.
+2. Preview one input file up to 128 MiB. The displayed output size is measured from the temporary result. Record whether FlipRing rendered a visual preview or showed only generated-file details. For PNG to JPEG, look for the transparency warning.
 3. Close the preview, then run the actual conversion. Open the saved file and confirm its format, page count or image appearance as appropriate.
 4. Confirm the original is still present and unchanged. For OCR, compare the recognized text with the source. For document conversion, also check line breaks, fonts and embedded images that matter to the sample.
 

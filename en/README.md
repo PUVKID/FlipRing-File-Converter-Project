@@ -27,11 +27,10 @@ A Windows app for file conversion, PDF editing, and OCR in one screen.
 
 Four main destinations and a More tools menu reduce the initial information density.
 
-Preview converts one temporary copy (up to 128 MiB) with the same engine, reports actual output bytes and format-loss warnings, and offers a matching recovery action on failure.
+Preview converts a temporary copy of one input file up to 128 MiB. Folders are not accepted as input. The displayed output size is measured from the temporary result. For a folder result, it sums the sizes of the generated files. After 60 seconds, the app requests cancellation and retains the temporary files until the worker finishes. Preview uses the same conversion engine and reports format-loss warnings.
 
 Existing formats, PDF/OCR, Korean/English, and light/dark/system themes remain available.
 
-The 60-second preview limit requests cancellation; temporary files remain until the worker finishes.
 
 [Version details](../docs/versions/1.15.0.md) · [Source](../history/1.15.0/소스/) · [Full comparison](../docs/revision-audit/1.15.0.md) · [Actual deployment checks](../docs/1.15.0_배포확인.md)
 
