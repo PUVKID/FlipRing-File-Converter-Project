@@ -22,7 +22,7 @@
 프로젝트 전체의 설명은 [레벨 1 · 입문](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)부터 [레벨 5 · 전문가](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)까지 같은 범위로 연결됩니다.
 
 <details open>
-<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
+<summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
 
@@ -161,7 +161,7 @@ README는 사용 안내이고 Python 파일은 코드입니다. 검사·복구·
 </details>
 
 <details>
-<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
+<summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
 
@@ -298,7 +298,7 @@ PUBLIC_EXCLUSIONS는 원문 보존과 정제 이유를 연결하며, 과거 자�
 </details>
 
 <details>
-<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
+<summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
 
@@ -433,7 +433,7 @@ ZIP 항목 대응과 파일명세도 함께 확인하여 공개 제외를 제품
 </details>
 
 <details>
-<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
+<summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
 
@@ -568,7 +568,7 @@ README 링크의 존재만으로 개별 파일 완전성을 증명할 수 없으
 </details>
 
 <details>
-<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
+<summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
 
