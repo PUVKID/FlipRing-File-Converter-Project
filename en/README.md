@@ -334,7 +334,7 @@ Distinct from an actual Windows screenshot, monitor-scaling changes, or frame-ra
 
 The existing configuration materials below also describe earlier preserved versions.
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -393,7 +393,7 @@ flowchart LR
 
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a name="-저장소-구성"></a>
 
@@ -519,7 +519,7 @@ Word/Excel infer rows/columns from text coordinates and do not fully restore ori
 
 Image recompression is lossy; lossless cleanup does not guarantee a smaller file. Cancellation requests are passed to the task, preserving results already completed.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -570,7 +570,7 @@ Then start the development entry point:
 
 Build scripts use PyInstaller/Inno Setup and stop if the output folder already exists. `build.py` also references additional distribution assets/notices; prepare these inputs before building.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-입출력과-도구-구성"></a>
 

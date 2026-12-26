@@ -270,7 +270,7 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 
 실제 Windows 화면 캡처·모니터 배율 변경이나 프레임 속도 증거와 구분합니다. 아래 기존 구성 자료는 이전 보존 버전의 설명도 포함합니다.
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -314,7 +314,7 @@ flowchart LR
     E --> F
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a name="-저장소-구성"></a>
 
@@ -398,7 +398,7 @@ Pillow·pi-heif는 이미지, pypdfium2·pypdf는 PDF 읽기와 편집, python-d
 
 이미지 재압축은 손실 방식이며 무손실 정리도 파일 크기 감소를 보장하지 않습니다. 취소 요청은 작업에 전달하고 이미 완성한 결과를 유지합니다.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -434,7 +434,7 @@ Copy-Item -LiteralPath ".\rust\astryx-theme\target\release\astryx-theme.exe" -De
 
 빌드 스크립트는 PyInstaller와 Inno Setup을 사용하며 기존 출력 폴더가 있으면 중단합니다. `build.py`는 추가 배포 자산·고지 파일도 참조하므로 빌드 전에 해당 입력을 함께 준비해야 합니다.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-입출력과-도구-구성"></a>
 
