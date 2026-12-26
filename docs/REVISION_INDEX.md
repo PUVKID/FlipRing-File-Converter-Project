@@ -28,7 +28,7 @@
 | **내부모션-작업전** | [자료 폴더](../history/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [상세 설명](versions/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) | [전체 비교·범위](revision-audit/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
 | **1.6.0** | [자료 폴더](../history/1.6.0) | [상세 설명](versions/1.6.0.md) | [전체 비교·범위](revision-audit/1.6.0.md) |
 | **1.7.0** | [자료 폴더](../history/1.7.0) | [상세 설명](versions/1.7.0.md) | [전체 비교·범위](revision-audit/1.7.0.md) |
-| **1.8.0** | [자료 폴더](../history/1.8.0) | [상세 설명](versions/1.8.0.md) | [전체 비교·범위](revision-audit/1.8.0.md) |
+| **1.8.0** | [자료 폴더](../history/1.8.0) | [읽기 안내](versions/1.8.0-reading.md) | [전체 비교·범위](revision-audit/1.8.0.md) |
 | **1.9.0** | [자료 폴더](../history/1.9.0) | [상세 설명](versions/1.9.0.md) | [전체 비교·범위](revision-audit/1.9.0.md) |
 | **1.10.0** | [폴더](../history/1.10.0/) | [설명](../docs/versions/1.10.0.md) | [전체 비교](../docs/revision-audit/1.10.0.md) |
 | **1.11.0** | [폴더](../history/1.11.0/) | [설명](../docs/versions/1.11.0.md) | [전체 비교](../docs/revision-audit/1.11.0.md) |

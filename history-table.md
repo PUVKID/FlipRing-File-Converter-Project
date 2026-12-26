@@ -17,7 +17,7 @@
 | 내부 모션-작업 전 | 내부 모션 확장 전 보존된 11개 Python 파일 | [폴더](history/내부모션-작업전/) · [설명](docs/versions/내부모션-작업전.md) | 직전 전체 차이: [1.4.0 대비 전체 차이](docs/diffs/내부모션-작업전.patch)<br>파일 범위 비교 설명: [전체 비교](docs/revision-audit/내부모션-작업전.md) |
 | 1.6.0 | 설치 구성의 AppVersion =1.6.0으로 확인한 이번 작업 전 소스 | [폴더](history/1.6.0/) · [설명](docs/versions/1.6.0.md) | 직전 전체 차이: [1.4.0 대비 전체 차이](docs/diffs/1.6.0.patch)<br>파일 범위 비교 설명: [전체 비교](docs/revision-audit/1.6.0.md) |
 | 1.7.0 | 이번 작업 흐름 확장 소스.<br>설치·실제 조작 결과는 별도 검증 기록으로 구분 | [폴더](history/1.7.0/) · [설명](docs/versions/1.7.0.md) | 직전 전체 차이: [1.6.0 대비 전체 차이](docs/diffs/1.7.0.patch)<br>파일 범위 비교 설명: [전체 비교](docs/revision-audit/1.7.0.md) |
-| 1.8.0 | 고정 창·영역 구분·배율 렌더 개선 | [폴더](history/1.8.0/) · [설명](docs/versions/1.8.0.md) | 직전 전체 차이: [1.7.0 대비 전체 차이](docs/diffs/1.8.0.patch)<br>파일 범위 비교 설명: [전체 비교](docs/revision-audit/1.8.0.md) |
+| 1.8.0 | 고정 창·영역 구분·배율 렌더 개선 | [폴더](history/1.8.0/) · [읽기 안내](docs/versions/1.8.0-reading.md) | 직전 전체 차이: [1.7.0 대비 전체 차이](docs/diffs/1.8.0.patch)<br>파일 범위 비교 설명: [전체 비교](docs/revision-audit/1.8.0.md) |
 | 1.9.0 | 파일 작업 공간·레시피·사용성 확장 | [폴더](history/1.9.0/) · [설명](docs/versions/1.9.0.md) | [전체 비교](docs/revision-audit/1.9.0.md) |
 | 1.10.0 | 대표 문서 엔진 개발 이력 | [폴더](history/1.10.0/) · [설명](docs/versions/1.10.0.md) | [전체 비교](docs/revision-audit/1.10.0.md) |
 | 1.11.0 | 간단한 기본 화면·문서 엔진·HWP 저장 | [폴더](history/1.11.0/) · [설명](docs/versions/1.11.0.md) | [전체 비교](docs/revision-audit/1.11.0.md) |

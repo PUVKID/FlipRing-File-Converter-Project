@@ -267,7 +267,7 @@ Deletion of the two public files is included in the full change comparison.
 
 - Improves file/folder dialogs, PDF page numbers, high-scaling icons/previews, and scroll access on small screens.
 
-- [1.8 actual changes and verification scope (Korean source)](../docs/versions/1.8.0.md) · [Screen guide (Korean source)](../소스/1.8-화면안내.md)
+- [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md) · [Screen guide (Korean source)](../소스/1.8-화면안내.md)
 
 - [163 feature checks and motion-synchronization verification (Korean source)](../docs/2026-11-02_검사실행구성보완.md) are recorded separately. This follow-up record concerns the preserved 1.8.0 product and check execution.
 
@@ -315,7 +315,7 @@ Connects file conversion and PDF processing around a radial menu and task queues
 | **Before internal-motion work** | 11 Python files preserved before internal-motion expansion | [Folder (Korean source)](../history/내부모션-작업전/) · [Description (Korean source)](../docs/versions/내부모션-작업전.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/내부모션-작업전.patch) |
 | **1.6.0** | Installer configuration AppVersion =1.6.0 identifies source before this work | [Folder (Korean source)](../history/1.6.0/) · [Description (Korean source)](../docs/versions/1.6.0.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/1.6.0.patch) |
 | **1.7.0** | Source expanding this workflow.<br>Installation/actual interaction results are distinguished in separate verification records | [Folder (Korean source)](../history/1.7.0/) · [Description (Korean source)](../docs/versions/1.7.0.md) | [Full differences from 1.6.0 (Korean source)](../docs/diffs/1.7.0.patch) |
-| **1.8.0** | Fixed window, separated areas, and improved scaling renders | [Folder (Korean source)](../history/1.8.0/) · [Description (Korean source)](../docs/versions/1.8.0.md) | [Full differences from 1.7.0 (Korean source)](../docs/diffs/1.8.0.patch) |
+| **1.8.0** | Fixed window, separated areas, and improved scaling renders | [Folder (Korean source)](../history/1.8.0/) · [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md) | [Full differences from 1.7.0 (Korean source)](../docs/diffs/1.8.0.patch) |
 | **1.9.0** | Expanded workspace, recipes, OCR review, and actual-state motion | [Folder (Korean source)](../history/1.9.0/) · [Description (Korean source)](../docs/versions/1.9.0.md) | [Full differences from 1.8.0 (Korean source)](../docs/revision-audit/1.9.0.md) |
 
 Correspondence between original revisions 1/2 and preserved files was not confirmed. Complete final sources for 1.3/1.5 were also not confirmed, so numbers are not invented to fill gaps. See [preservation scope and comparison limits (Korean source)](../docs/VERSIONS.md).
@@ -662,7 +662,7 @@ Each description distinguishes partial materials from actual product versions.
 | **Before internal-motion work** | [Material folder (Korean source)](../history/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
 | **1.6.0** | [Material folder (Korean source)](../history/1.6.0) | [Detailed description (Korean source)](../docs/versions/1.6.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.6.0.md) |
 | **1.7.0** | [Material folder (Korean source)](../history/1.7.0) | [Detailed description (Korean source)](../docs/versions/1.7.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.7.0.md) |
-| **1.8.0** | [Material folder (Korean source)](../history/1.8.0) | [Detailed description (Korean source)](../docs/versions/1.8.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.8.0.md) |
+| **1.8.0** | [Material folder (Korean source)](../history/1.8.0) | [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.8.0.md) |
 | **1.9.0** | [Material folder (Korean source)](../history/1.9.0) | [Detailed description (Korean source)](../docs/versions/1.9.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.9.0.md) |
 | **1.10.0** | [Folder (Korean source)](../history/1.10.0/) | [Description (Korean source)](../docs/versions/1.10.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.10.0.md) |
 | **1.11.0** | [Folder (Korean source)](../history/1.11.0/) | [Description (Korean source)](../docs/versions/1.11.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.11.0.md) |
