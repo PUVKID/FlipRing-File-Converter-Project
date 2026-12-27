@@ -19,3 +19,19 @@
 | **1.15.0** | Preview your conversion before saving | [English](versions/1.15.0.md) · [한국어](../../docs/versions/1.15.0.md) | [Previous version](../../docs/revision-audit/1.15.0.md) |
 
 The [Korean archive index](../../docs/REVISION_INDEX.md) also lists named source snapshots and retained materials.
+
+## Archive and source records
+
+[Five-level archive guide](archive-records.md)
+
+| Record | Reading guides | Comparison |
+| --- | --- | --- |
+| Before the soft-design changes | [English guide](archive-records.md#user-content-archive-soft-design) · [Korean record](../../docs/versions/부드러운디자인-작업전.md) | [Comparison, Korean](../../docs/revision-audit/부드러운디자인-작업전.md) |
+| Before the button-motion changes | [English guide](archive-records.md#user-content-archive-button-motion) · [Korean record](../../docs/versions/버튼모션-작업전.md) | [Comparison, Korean](../../docs/revision-audit/버튼모션-작업전.md) |
+| Before the combo-box changes | [English guide](archive-records.md#user-content-archive-combo-box) · [Korean record](../../docs/versions/콤보-작업전.md) | [Comparison, Korean](../../docs/revision-audit/콤보-작업전.md) |
+| Before the tab-rendering changes | [English guide](archive-records.md#user-content-archive-tab-rendering) · [Korean record](../../docs/versions/탭잔상-작업전.md) | [Comparison, Korean](../../docs/revision-audit/탭잔상-작업전.md) |
+| Before the hover-contrast changes | [English guide](archive-records.md#user-content-archive-hover-contrast) · [Korean record](../../docs/versions/호버대비-작업전.md) | [Comparison, Korean](../../docs/revision-audit/호버대비-작업전.md) |
+| Before the internal-motion changes | [English guide](archive-records.md#user-content-archive-internal-motion) · [Korean record](../../docs/versions/내부모션-작업전.md) | [Comparison, Korean](../../docs/revision-audit/내부모션-작업전.md) |
+| Earlier 1.11.0 delivery record | [English guide](archive-records.md#user-content-archive-delivery) · [Korean record](../../docs/versions/최종.md) | [Comparison, Korean](../../docs/revision-audit/최종.md) |
+| Published source comparison | [English guide](archive-records.md#user-content-archive-source) · [Korean record](../../docs/revision-audit/현행소스.md) | [Comparison, Korean](../../docs/revision-audit/현행소스.md) |
+| Separately preserved working materials | [English guide](archive-records.md#user-content-archive-preserved-materials) · [Korean record](../../docs/SOURCE_MATERIALS.md) | [Comparison, Korean](../../docs/2026-11-02_공개반영재개검증.md) |
