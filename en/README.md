@@ -54,7 +54,7 @@ A one-time simultaneous crash of the compiler and app was followed by successful
 
 Physical Explorer Shift-drag was not rerun for this installed build.
 
-[Version details (Korean source)](../docs/versions/1.14.0.md) · [Source](../history/1.14.0/소스/) · [Full comparison with 1.13 (Korean source)](../docs/revision-audit/1.14.0.md) · [Current check scope (Korean source)](../docs/1.14.0_배포확인.md)
+[English · 1.14.0](docs/versions/1.14.0.md) · [Version details (Korean source)](../docs/versions/1.14.0.md) · [Source](../history/1.14.0/소스/) · [Full comparison with 1.13 (Korean source)](../docs/revision-audit/1.14.0.md) · [Current check scope (Korean source)](../docs/1.14.0_배포확인.md)
 
 <a id="1130--작업-완성도-확장"></a>
 
@@ -62,7 +62,7 @@ Physical Explorer Shift-drag was not rerun for this installed build.
 
 Expands before/after comparison, compatibility guidance, optional metadata cleanup, and task recovery. The executable, installer, and full source ZIP were built and their component files compared. Windows installation, comparison of all installed files, and startup of the new distributed executable were checked. Actual Explorer Shift-drag checks confirmed PNG/PDF creation, original preservation, and center cancellation. The user directly checked light/dark screens and motion in file dialogs, PDF, OCR, and review tools. [Distribution check scope (Korean source)](../docs/1.13.0_배포확인.md) is documented separately.
 
-[Version description (Korean source)](../docs/versions/1.13.0.md) · [Source (Korean source)](../history/1.13.0/소스/) · [Preceding comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) · [Final public-source synchronization comparison (Korean source)](../docs/revision-audit/1.13.0-최종동기화.md)
+[English · 1.13.0](docs/versions/1.13.0.md) · [Version description (Korean source)](../docs/versions/1.13.0.md) · [Source (Korean source)](../history/1.13.0/소스/) · [Preceding comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) · [Final public-source synchronization comparison (Korean source)](../docs/revision-audit/1.13.0-최종동기화.md)
 
 <a id="1121--문서-입력-보완"></a>
 
@@ -74,7 +74,7 @@ Executables, installers, and full source were built, with Windows installation/s
 
 Actual Explorer conversion/cancellation and generated files were compared; remaining checks are recorded in the detailed document.
 
-[Version description (Korean source)](../docs/versions/1.12.1.md) · [Source (Korean source)](../history/1.12.1/소스/) · [Preceding comparison (Korean source)](../docs/revision-audit/1.12.1.md)
+[English · 1.12.1](docs/versions/1.12.1.md) · [Version description (Korean source)](../docs/versions/1.12.1.md) · [Source (Korean source)](../history/1.12.1/소스/) · [Preceding comparison (Korean source)](../docs/revision-audit/1.12.1.md)
 
 Installation and redetection from Pandoc 3.13 to 3.14 were confirmed with exit code 0 through the actual installation backend.
 
@@ -90,7 +90,7 @@ Adds batch conversion retaining folder structure, target sizes, before/after com
 
 Saves light/dark/system theme selection; external tools are installed through the app's installation buttons.
 
-[1.12 usage and 50 improvements (Korean source)](../docs/versions/1.12.0.md) · [Installer and full source](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.12.0)
+[English · 1.12.0](docs/versions/1.12.0.md) · [1.12 usage and 50 improvements (Korean source)](../docs/versions/1.12.0.md) · [Installer and full source](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.12.0)
 
 <a id="읽는-수준-선택"></a>
 
@@ -665,10 +665,10 @@ Each description distinguishes partial materials from actual product versions.
 | **1.9.0** | [Material folder (Korean source)](../history/1.9.0) | [Detailed description (Korean source)](../docs/versions/1.9.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.9.0.md) |
 | **1.10.0** | [Folder (Korean source)](../history/1.10.0/) | [Description (Korean source)](../docs/versions/1.10.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.10.0.md) |
 | **1.11.0** | [Folder (Korean source)](../history/1.11.0/) | [Description (Korean source)](../docs/versions/1.11.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.11.0.md) |
-| **1.12.0** | [Folder (Korean source)](../history/1.12.0/) | [Description (Korean source)](../docs/versions/1.12.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.0.md) |
-| **1.14.0** | [Folder](../history/1.14.0/) | [Description (Korean source)](../docs/versions/1.14.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.14.0.md) |
-| **1.13.0** | [Folder (Korean source)](../history/1.13.0/) | [Description (Korean source)](../docs/versions/1.13.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) |
-| **1.12.1** | [Folder (Korean source)](../history/1.12.1/) | [Description (Korean source)](../docs/versions/1.12.1.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.1.md) |
+| **1.12.0** | [Folder (Korean source)](../history/1.12.0/) | [English · 1.12.0](docs/versions/1.12.0.md) · [Description (Korean source)](../docs/versions/1.12.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.0.md) |
+| **1.14.0** | [Folder](../history/1.14.0/) | [English · 1.14.0](docs/versions/1.14.0.md) · [Description (Korean source)](../docs/versions/1.14.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.14.0.md) |
+| **1.13.0** | [Folder (Korean source)](../history/1.13.0/) | [English · 1.13.0](docs/versions/1.13.0.md) · [Description (Korean source)](../docs/versions/1.13.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) |
+| **1.12.1** | [Folder (Korean source)](../history/1.12.1/) | [English · 1.12.1](docs/versions/1.12.1.md) · [Description (Korean source)](../docs/versions/1.12.1.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.1.md) |
 | **Final** | [Folder (Korean source)](../소스/) | [Description (Korean source)](../docs/versions/최종.md)<br>[Full comparison (Korean source)](../docs/revision-audit/최종.md) |
 | **Current source** | Remote 726 baseline: [Material folder (Korean source)](../%EC%86%8C%EC%8A%A4)<br>Current candidate: [Folder (Korean source)](../소스/) | Remote 726 baseline: [Detailed description (Korean source)](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>Current candidate: [Description (Korean source)](../docs/revision-audit/현행소스.md)<br>Remote 726 baseline: [Full comparison/scope (Korean source)](../docs/revision-audit/%ED%98%84%ED%96%89%EC%86%8C%EC%8A%A4.md)<br>Current candidate: [Full comparison (Korean source)](../docs/revision-audit/현행소스.md) |
 | **Unique working code and documents** | [Material folder (Korean source)](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [Detailed description (Korean source)](../docs/SOURCE_MATERIALS.md)<br>[Full comparison/scope (Korean source)](../docs/2026-11-02_%EA%B3%B5%EA%B0%9C%EB%B0%98%EC%98%81%EC%9E%AC%EA%B0%9C%EA%B2%80%EC%A6%9D.md) |
