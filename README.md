@@ -486,6 +486,8 @@ Windows 글꼴·운영 체제 API와 선택한 기능의 실행 파일이 필요
 
 기존 MIT 라이선스는 [적용 범위 문서](소스/LICENSE.txt)를 따릅니다. 외부 구성요소와 글꼴의 별도 라이선스도 함께 확인하세요.
 
+보관된 [외부 구성요소 라이선스 파일](소스/licenses/)과 함께 [Mesa 공식 라이선스 문서](https://docs.mesa3d.org/license.html), [FreeType 공식 라이선스 문서](https://freetype.org/license.html)를 참고하세요. 보관된 Mesa HTML은 라이선스 페이지 사본입니다. 사이트 메뉴와 다른 페이지는 Mesa 공식 문서에서 열 수 있습니다.
+
 ---
 
 <div align="center">

@@ -629,6 +629,8 @@ Windows fonts, OS APIs, and executables for selected features are required.
 
 The existing MIT license follows the [scope document (Korean source)](../소스/LICENSE.txt). Check separate licenses for external components and fonts as well.
 
+See the [retained third-party license files](../소스/licenses/), the [official Mesa license documentation](https://docs.mesa3d.org/license.html) and the [official FreeType license documentation](https://freetype.org/license.html). The retained Mesa HTML is a copy of the license page. Its site navigation and related pages are available in the official documentation.
+
 ---
 
 <div align="center">
