@@ -28,6 +28,8 @@
 | **1.14.0** | [폴더](../history/1.14.0/) | [설명](versions/1.14.0.md) · [English](../en/docs/versions/1.14.0.md) | [1.13과 전체 비교](revision-audit/1.14.0.md) |
 | **1.15.0** | [폴더](../history/1.15.0/) | [설명](versions/1.15.0.md) · [English](../en/docs/versions/1.15.0.md) | [직전 전체 비교](revision-audit/1.15.0.md) |
 
+[공개 릴리스 다운로드](DOWNLOADS.md)
+
 ## 이름이 붙은 보관 자료와 소스
 
 | 차수·자료 | 자료 폴더·원본 | 상세 설명 | 직전 비교·범위 |

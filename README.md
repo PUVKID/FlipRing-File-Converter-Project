@@ -29,6 +29,8 @@
 
 [Windows 1.15.0 다운로드](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0)에서 설치하려면 Setup.exe를, 압축을 풀어서 실행하려면 Windows ZIP을 선택하세요. ZIP 전체를 풀고 그 폴더에서 FlipRing을 실행합니다. Source ZIP은 빌드용입니다.
 
+[버전별 다운로드](docs/DOWNLOADS.md)
+
 미리보기는 128 MiB 이하의 입력 파일 한 개를 임시 복사해 변환합니다. 폴더는 입력으로 받지 않습니다. 표시되는 결과 크기는 실제 임시 변환 결과를 잰 값이며, 결과가 폴더이면 그 안의 파일 크기를 합산합니다. 60초가 지나면 취소를 요청하고, 작업이 끝난 뒤 임시 파일을 정리합니다. 손실 경고를 확인하고, 실패하면 원인에 맞는 해결 버튼을 사용합니다. 한국어·영어와 라이트·다크·시스템 테마, 기존 변환·PDF·OCR·빠른 작업은 유지합니다.
 
 [차수 설명](docs/versions/1.15.0.md) · [소스](history/1.15.0/소스/) · [직전 전체 비교](docs/revision-audit/1.15.0.md) · [사용·제한](docs/1.15-사용안내.md) · [실제 배포 확인](docs/1.15.0_배포확인.md)

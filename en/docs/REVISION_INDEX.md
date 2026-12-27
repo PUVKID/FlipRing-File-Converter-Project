@@ -20,6 +20,8 @@
 
 The [Korean archive index](../../docs/REVISION_INDEX.md) also lists named source snapshots and retained materials.
 
+[Public release downloads](DOWNLOADS.md)
+
 ## Archive and source records
 
 [Five-level archive guide](archive-records.md)
