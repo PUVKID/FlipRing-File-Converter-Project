@@ -249,7 +249,7 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 | **호버대비-작업전** | app·GUI 검사만 남은 부분 기준본 | [폴더](history/호버대비-작업전/) · [설명](docs/versions/호버대비-작업전.md) | 직전 비교 대상·순서 근거 없음 |
 | **1.4.0** | 설치 구성의 AppVersion =1.4.0으로 확인한 스튜디오 재설계 전 소스 | [폴더](history/1.4.0/) · [설명](docs/versions/1.4.0.md) | [1.2.0 대비 전체 차이](docs/diffs/1.4.0.patch) |
 | **내부 모션-작업 전** | 내부 모션 확장 전 보존된 11개 Python 파일 | [폴더](history/내부모션-작업전/) · [설명](docs/versions/내부모션-작업전.md) | [1.4.0 대비 전체 차이](docs/diffs/내부모션-작업전.patch) |
-| **1.6.0** | 설치 구성의 AppVersion =1.6.0으로 확인한 이번 작업 전 소스 | [폴더](history/1.6.0/) · [설명](docs/versions/1.6.0.md) | [1.4.0 대비 전체 차이](docs/diffs/1.6.0.patch) |
+| **1.6.0** | 설치 구성의 AppVersion =1.6.0으로 확인한 이번 작업 전 소스 | [폴더](history/1.6.0/) · [한국어 요약](docs/versions/1.6.0-reading.md) · [한국어 Markdown 원문](docs/versions/1.6.0.md) | [1.4.0 대비 전체 차이](docs/diffs/1.6.0.patch) |
 | **1.7.0** | 이번 작업 흐름 확장 소스.<br>설치·실제 조작 결과는 별도 검증 기록으로 구분 | [폴더](history/1.7.0/) · [설명](docs/versions/1.7.0.md) | [1.6.0 대비 전체 차이](docs/diffs/1.7.0.patch) |
 | **1.8.0** | 고정 창·영역 구분·배율 렌더 개선 | [폴더](history/1.8.0/) · [1.8.0 읽기 안내](docs/versions/1.8.0-reading.md) | [1.7.0 대비 전체 차이](docs/diffs/1.8.0.patch) |
 | **1.9.0** | 작업 공간·레시피·OCR 검토와 실제 상태 모션 확장 | [폴더](history/1.9.0/) · [설명](docs/versions/1.9.0.md) | [1.8.0 대비 전체 차이](docs/revision-audit/1.9.0.md) |
@@ -507,7 +507,7 @@ Windows 글꼴·운영 체제 API와 선택한 기능의 실행 파일이 필요
 | :---: | :--- | :--- |
 | **1.2.0** | [자료 폴더](history/1.2.0) | [상세 설명](docs/versions/1.2.0.md)<br>[전체 비교·범위](docs/revision-audit/1.2.0.md) · [English](en/docs/versions/1.2.0.md) |
 | **1.4.0** | [자료 폴더](history/1.4.0) | [상세 설명](docs/versions/1.4.0.md)<br>[전체 비교·범위](docs/revision-audit/1.4.0.md) · [English](en/docs/versions/1.4.0.md) |
-| **1.6.0** | [자료 폴더](history/1.6.0) | [상세 설명](docs/versions/1.6.0.md)<br>[전체 비교·범위](docs/revision-audit/1.6.0.md) · [한국어 읽기 안내](docs/versions/1.6.0-reading.md) · [English](en/docs/versions/1.6.0.md) |
+| **1.6.0** | [자료 폴더](history/1.6.0) | [한국어 Markdown 원문](docs/versions/1.6.0.md)<br>[전체 비교·범위](docs/revision-audit/1.6.0.md) · [한국어 읽기 안내](docs/versions/1.6.0-reading.md) · [English](en/docs/versions/1.6.0.md) |
 | **1.7.0** | [자료 폴더](history/1.7.0) | [상세 설명](docs/versions/1.7.0.md)<br>[전체 비교·범위](docs/revision-audit/1.7.0.md) · [English](en/docs/versions/1.7.0.md) |
 | **1.8.0** | [자료 폴더](history/1.8.0) | [1.8.0 읽기 안내](docs/versions/1.8.0-reading.md)<br>[전체 비교·범위](docs/revision-audit/1.8.0.md) · [English](en/docs/versions/1.8.0.md) |
 | **1.9.0** | [자료 폴더](history/1.9.0) | [상세 설명](docs/versions/1.9.0.md)<br>[전체 비교·범위](docs/revision-audit/1.9.0.md) · [English](en/docs/versions/1.9.0.md) |

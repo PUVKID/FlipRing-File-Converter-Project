@@ -16,7 +16,7 @@
 | :---: | :--- | :--- | :--- |
 | **1.2.0** | [자료 폴더](../history/1.2.0) | [상세 설명](versions/1.2.0.md) · [English](../en/docs/versions/1.2.0.md) | [전체 비교·범위](revision-audit/1.2.0.md) |
 | **1.4.0** | [자료 폴더](../history/1.4.0) | [상세 설명](versions/1.4.0.md) · [English](../en/docs/versions/1.4.0.md) | [전체 비교·범위](revision-audit/1.4.0.md) |
-| **1.6.0** | [자료 폴더](../history/1.6.0) | [상세 설명](versions/1.6.0.md) · [한국어 읽기 안내](versions/1.6.0-reading.md) · [English](../en/docs/versions/1.6.0.md) | [전체 비교·범위](revision-audit/1.6.0.md) |
+| **1.6.0** | [자료 폴더](../history/1.6.0) | [한국어 Markdown 원문](versions/1.6.0.md) · [한국어 읽기 안내](versions/1.6.0-reading.md) · [English](../en/docs/versions/1.6.0.md) | [전체 비교·범위](revision-audit/1.6.0.md) |
 | **1.7.0** | [자료 폴더](../history/1.7.0) | [상세 설명](versions/1.7.0.md) · [English](../en/docs/versions/1.7.0.md) | [전체 비교·범위](revision-audit/1.7.0.md) |
 | **1.8.0** | [자료 폴더](../history/1.8.0) | [읽기 안내](versions/1.8.0-reading.md) · [English](../en/docs/versions/1.8.0.md) | [전체 비교·범위](revision-audit/1.8.0.md) |
 | **1.9.0** | [자료 폴더](../history/1.9.0) | [상세 설명](versions/1.9.0.md) · [English](../en/docs/versions/1.9.0.md) | [전체 비교·범위](revision-audit/1.9.0.md) |
