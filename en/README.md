@@ -34,7 +34,7 @@ Preview converts a temporary copy of one input file up to 128 MiB. Folders are n
 Existing formats, PDF/OCR, Korean/English, and light/dark/system themes remain available.
 
 
-[Version details](../docs/versions/1.15.0.md) · [Source](../history/1.15.0/소스/) · [Full comparison](../docs/revision-audit/1.15.0.md) · [Actual deployment checks](../docs/1.15.0_배포확인.md)
+[Version details](docs/versions/1.15.0.md) · [한국어](../docs/versions/1.15.0.md) · [Source](../history/1.15.0/소스/) · [Full comparison](../docs/revision-audit/1.15.0.md) · [Actual deployment checks](../docs/1.15.0_배포확인.md)
 
 ## 1.14.0 · consistent spacing and a Rust theme engine
 

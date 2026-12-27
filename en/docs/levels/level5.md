@@ -31,6 +31,6 @@ Use the [deployment record and published digest list](../../../docs/1.15.0_배�
 | [1.12.0](../../../docs/versions/1.12.0.md) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
 | [1.13.0](../../../docs/versions/1.13.0.md) | Before/after comparison, compatibility guidance, and more recovery options. |
 | [1.14.0](../../../docs/versions/1.14.0.md) | Spacing and control states, with a Rust-generated Qt style. |
-| [1.15.0, same level](../../../docs/versions/1.15.0.md#user-content-reading-level-5) | Simpler navigation and real conversion previews. |
+| [1.15.0, same level](../versions/1.15.0.md#user-content-reading-level-5) · [한국어](../../../docs/versions/1.15.0.md#user-content-reading-level-5) | Simpler navigation and real conversion previews. |
 
 [English project guide and earlier versions](../../README.md) · [한국어](../../../docs/읽기안내/레벨5.md)
