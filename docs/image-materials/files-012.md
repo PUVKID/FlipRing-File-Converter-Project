@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[전체 목차](../IMAGE_MATERIALS.md)
+[전체 목차](../IMAGE_MATERIALS.md) · [이전 목록](files-011.md) · [다음 목록](files-013.md)
 
 </div>
 

@@ -2,6 +2,8 @@
 
 [Project overview](../README.md) · [English revision index](REVISION_INDEX.md) · [Korean archive index](../../docs/REVISION_INDEX.md)
 
+Browse the file inventory in Korean: [part 1](../../docs/source-materials/001.md) · [part 2](../../docs/source-materials/002.md). Bytes and checksums describe the preserved records. Entries marked as current public files link to copies whose contents differ from the archived record.
+
 Read by level · [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
 <a id="reading-level-1"></a>
