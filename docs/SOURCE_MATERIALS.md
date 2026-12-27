@@ -8,7 +8,7 @@
 
 # 공개 제품자료와 압축 소스
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+보관된 코드·설정·사용 문서·설계 기록·라이선스는 [공개 파일 명세](source-materials/files.json)에서 찾을 수 있습니다. 파일이 어느 버전에 속하는지는 [전체 차수](REVISION_INDEX.md), 압축 안의 위치는 [공개 ZIP 멤버 대응](source-materials/archive-members.json)에서 확인합니다. [영문 보관 자료 안내](../en/docs/archive-records.md)도 볼 수 있습니다.
 
 **기술 분류:** 제품 원본 보관 · 코드·설정·사용 문서
 
@@ -50,7 +50,7 @@ ZIP 안의 파일은 공개 ZIP 멤버 대응 목록으로 연결합니다.
 
 어느 차수의 어떤 파일인지 찾은 뒤 코드를 읽습니다.
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+파일을 찾는 것이 목적이라면 먼저 자료 이름과 해당 차수를 확인하세요.
 
 <a id="level-1-section-2"></a>
 
@@ -154,7 +154,7 @@ README는 사용 안내이고 Python 파일은 코드입니다. 검사·복구·
 
 파일별 비교·크기·해시 자세히 보기
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+찾은 파일이 어떤 작업에서 나온 것인지 알고 싶다면 그 차수의 변경 설명과 함께 읽으세요.
 
 [프로젝트](../README.md) · [전체 차수](REVISION_INDEX.md) · [원본 자료](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4)
 
@@ -189,7 +189,7 @@ files.json은 공개 사본의 파일 대응을, archive-members.json은 압축 
 
 파일 명세만 보면 압축 내부 위치를, 차수 표만 보면 개별 파일 식별을 놓칠 수 있어 서로 보완합니다.
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+파일 명세는 공개 경로를 찾는 데, ZIP 멤버 대응은 압축 안의 위치를 확인하는 데 씁니다.
 
 <a id="level-2-section-2"></a>
 
@@ -293,7 +293,7 @@ PUBLIC_EXCLUSIONS는 원문 보존과 정제 이유를 연결하며, 과거 자�
 
 파일별 비교·크기·해시 자세히 보기
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+같은 경로에 있던 두 파일을 비교할 때는 각각 어느 시점의 기록인지 먼저 확인합니다.
 
 [프로젝트](../README.md) · [전체 차수](REVISION_INDEX.md) · [원본 자료](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4)
 
@@ -326,7 +326,7 @@ PUBLIC_EXCLUSIONS는 원문 보존과 정제 이유를 연결하며, 과거 자�
 
 찾은 파일의 목적을 해당 차수 설명과 대조하고 실행 여부는 별도로 판단합니다.
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+찾으려는 코드·설정·문서의 원래 경로와 차수를 먼저 적어 두면 이후의 비교 기준이 분명해집니다.
 
 <a id="level-3-section-2"></a>
 
@@ -430,7 +430,7 @@ ZIP 항목 대응과 파일 명세도 함께 확인하여 공개 제외를 제�
 
 파일별 비교·크기·해시 자세히 보기
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+비교 전에 파일명과 상대 경로를 맞추고, 같은 이름이라도 서로 다른 차수에서 온 파일은 따로 봅니다.
 
 [프로젝트](../README.md) · [전체 차수](REVISION_INDEX.md) · [원본 자료](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4)
 
@@ -463,7 +463,7 @@ ZIP 항목 대응과 파일 명세도 함께 확인하여 공개 제외를 제�
 
 자료의 보존 시점과 공개 위치를 연결하지만 서로 다른 시점의 코드가 함께 실행된다는 의존성 계약은 제공하지 않습니다.
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+제품 코드와 검사·복구·배포 도구는 각각 어떤 환경과 입력을 전제로 하는지 구분해 봅니다.
 
 <a id="level-4-section-2"></a>
 
@@ -567,7 +567,7 @@ README 링크의 존재만으로 개별 파일 완전성을 증명할 수 없으
 
 파일별 비교·크기·해시 자세히 보기
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+파일이 추가되었는지, 이름이 바뀌었는지, 같은 위치의 내용이 달라졌는지 각각 확인합니다.
 
 [프로젝트](../README.md) · [전체 차수](REVISION_INDEX.md) · [원본 자료](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4)
 
@@ -593,7 +593,7 @@ README 링크의 존재만으로 개별 파일 완전성을 증명할 수 없으
 
 ## 목적과 이 차수의 역할
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+파일 수를 비교할 때는 집계 범위와 기록 시점을 먼저 맞춥니다. 전체 원본 기록과 현재 공개 사본의 분모는 서로 다릅니다.
 
 <div id="features"></div>
 
@@ -603,7 +603,7 @@ README 링크의 존재만으로 개별 파일 완전성을 증명할 수 없으
 
 **항목:** 1
 
-**이 차수에서 확인할 내용:** 이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+**검증 단위:** 차수, 원래 경로, 크기, SHA-256을 한 묶음으로 확인합니다.
 
 **항목:** 2
 
@@ -685,7 +685,7 @@ README 링크의 존재만으로 개별 파일 완전성을 증명할 수 없으
 <details>
 <summary><strong>파일별 비교·크기·해시 자세히 보기</strong></summary>
 
-이전에 보강한 제품 코드·설정·사용법·설계·라이선스의 현재 공개 사본을 [보강 자료 파일 명세](source-materials/files.json)에서 확인합니다. [전체 차수](REVISION_INDEX.md)와 [공개 ZIP 멤버 대응](source-materials/archive-members.json)을 함께 제공합니다.
+같은 파일이라고 판단하려면 경로와 크기만 같아도 충분하지 않습니다. 해당 기록에서 해시까지 대조합니다.
 
 </details>
 
