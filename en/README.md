@@ -104,8 +104,6 @@ Saves light/dark/system theme selection; external tools are installed through th
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Module design, state transitions, verification boundaries, and implementation choices. |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
 
-All guides cover the same project and all revisions. The existing detailed body remains below.
-
 <!-- project-levels:end -->
 
 <a id="1110--간단한-기본-화면과-문서-변환"></a>
