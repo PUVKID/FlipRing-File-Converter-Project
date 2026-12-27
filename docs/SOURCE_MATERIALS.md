@@ -173,7 +173,7 @@ README는 사용 안내이고 Python 파일은 코드입니다. 검사·복구·
 
 [같은 수준 프로젝트](읽기안내/레벨2.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md) · [레벨 1 · 입문](#user-content-reading-level-1) · [레벨 2 · 초급](#user-content-reading-level-2) · [레벨 3 · 중급](#user-content-reading-level-3) · [레벨 4 · 고급](#user-content-reading-level-4) · [레벨 5 · 전문가](#user-content-reading-level-5) · [프로젝트 첫 화면](../README.md)
 
-files.json은 공개 사 본의 파일 대응을, archive-members.json은 압축 내부 항목과 공개 경로의 대응을 제공합니다.
+files.json은 공개 사본의 파일 대응을, archive-members.json은 압축 내부 항목과 공개 경로의 대응을 제공합니다.
 
 전체 차수 안내는 그 파일이 어떤 시점의 작업인지 연결합니다. 원문 경로·출처·해시를 따라 기능 소스와 보조 도구를 구분하는 흐름입니다.
 
