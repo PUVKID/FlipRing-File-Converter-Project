@@ -374,7 +374,7 @@ The PDF screen provides page editing and OCR as separate tasks.
 | **OCR** | Korean/English recognition and document output with Tesseract |
 | **Result preservation** | Outputs a new name when an existing name conflicts |
 
-![Flow diagram · Selected files → Format classification and output selection → Python conversion → FFmpeg / Pandoc / LibreOffice → PDF tasks and OCR → New result files](../docs/images/portfolio-flow/a42de1a120f9b6e2.png)
+![Flow diagram elements: Selected files, Format classification and output selection, Python conversion, FFmpeg / Pandoc / LibreOffice, PDF tasks and OCR, New result files](../docs/images/portfolio-flow/a42de1a120f9b6e2.png)
 
 <details>
 <summary>Mermaid source</summary>
