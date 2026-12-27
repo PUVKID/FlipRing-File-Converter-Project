@@ -31,9 +31,9 @@ On the [Windows 1.15.0 release page](https://github.com/PUVKID/FlipRing-File-Con
 | --- | --- |
 | [1.2.0](../versions/1.2.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.2.0.md#user-content-reading-level-1) | DragWheel Mono source. |
 | [1.4.0](../versions/1.4.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.4.0.md#user-content-reading-level-1) | File conversion before the Studio redesign. |
-| [1.6.0](../versions/1.6.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.6.0.md#user-content-reading-level-1) | Shared file dialogs and motion. |
+| [1.6.0](../versions/1.6.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.6.0-reading.md#user-content-reading-level-1) | Shared file dialogs and motion. |
 | [1.7.0](../versions/1.7.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.7.0.md#user-content-reading-level-1) | Saved presets and preflight checks. |
-| [1.8.0](../versions/1.8.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.8.0.md#user-content-reading-level-1) | Fixed window size and finite feedback. |
+| [1.8.0](../versions/1.8.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.8.0-reading.md#user-content-reading-level-1) | Fixed window size and finite feedback. |
 | [1.9.0](../versions/1.9.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.9.0.md#user-content-reading-level-1) | Workspace, recipes and review tools. |
 | [1.10.0](../versions/1.10.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.10.0.md#user-content-reading-level-1) | Document engine development record. |
 | [1.11.0](../versions/1.11.0.md#user-content-reading-level-1) · [한국어](../../../docs/versions/1.11.0.md#user-content-reading-level-1) | Basic conversion and document-engine checks. |
