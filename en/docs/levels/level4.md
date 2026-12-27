@@ -25,6 +25,14 @@ Since 1.14.0, a bundled Rust program generates Qt style rules during startup or 
 
 | Version | What changed |
 | --- | --- |
+| [1.2.0](../versions/1.2.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.2.0.md#user-content-reading-level-4) | DragWheel Mono source. |
+| [1.4.0](../versions/1.4.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.4.0.md#user-content-reading-level-4) | File conversion before the Studio redesign. |
+| [1.6.0](../versions/1.6.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.6.0.md#user-content-reading-level-4) | Shared file dialogs and motion. |
+| [1.7.0](../versions/1.7.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.7.0.md#user-content-reading-level-4) | Saved presets and preflight checks. |
+| [1.8.0](../versions/1.8.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.8.0.md#user-content-reading-level-4) | Fixed window size and finite feedback. |
+| [1.9.0](../versions/1.9.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.9.0.md#user-content-reading-level-4) | Workspace, recipes and review tools. |
+| [1.10.0](../versions/1.10.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.10.0.md#user-content-reading-level-4) | Document engine development record. |
+| [1.11.0](../versions/1.11.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.11.0.md#user-content-reading-level-4) | Basic conversion and document-engine checks. |
 | [1.12.0](../versions/1.12.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.12.0.md#user-content-reading-level-4) | Saved quick actions, batch conversion that keeps folder structure, and light, dark or system themes. |
 | [1.12.1](../versions/1.12.1.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.12.1.md#user-content-reading-level-4) | ABW and DIF input, embedded picture fixes and preset spacing. |
 | [1.13.0](../versions/1.13.0.md#user-content-reading-level-4) · [한국어](../../../docs/versions/1.13.0.md#user-content-reading-level-4) | Before/after comparison, compatibility guidance, and more recovery options. |

@@ -130,7 +130,7 @@ Some video/audio/document features require separate helpers such as FFmpeg and P
 
 The executable and installer have no code-signing certificate applied.
 
-[1.10 development history (Korean source)](../docs/versions/1.10.0.md) · [1.11 actual checks (Korean source)](../docs/versions/1.11.0.md) · [Full source](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/download/v1.11.0/FlipRing-1.11.0-Source.zip)
+[English · 1.10.0](docs/versions/1.10.0.md) · [1.10 development history (Korean source)](../docs/versions/1.10.0.md) · [English · 1.11.0](docs/versions/1.11.0.md) · [1.11 actual checks (Korean source)](../docs/versions/1.11.0.md) · [Full source](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/download/v1.11.0/FlipRing-1.11.0-Source.zip)
 
 **Technical category:** Desktop software › Qt and document processing › file conversion, PDF, and OCR
 
@@ -202,7 +202,7 @@ Partial copies from before screen changes are not independent installers; first 
 
 ## Historical 1.9.0 workspace and 1.11.0 validation records
 
-See the [1.11.0 validation and distribution notes](../docs/versions/1.11.0.md) and the [published 1.15.0 release](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0).
+See the [English · 1.11.0](docs/versions/1.11.0.md) · [1.11.0 validation and distribution notes](../docs/versions/1.11.0.md) and the [published 1.15.0 release](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0).
 
 Below are screens and usage examples from the earlier 1.9.0 public baseline.
 
@@ -220,7 +220,7 @@ Defaults to local processing and saving new results while preserving originals.
 
 - Accepts clipboard input and screen-region captures explicitly initiated by the user. Displays actual task waiting/execution/results and retains reduced-motion settings.
 
-- [1.9 implementation, actual checks, and limits (Korean source)](../docs/versions/1.9.0.md) · [User guide (Korean source)](../소스/1.9-확장안내.md) · [Full comparison with 1.8 (Korean source)](../docs/revision-audit/1.9.0.md)
+- [English · 1.9.0](docs/versions/1.9.0.md) · [1.9 implementation, actual checks, and limits (Korean source)](../docs/versions/1.9.0.md) · [User guide (Korean source)](../소스/1.9-확장안내.md) · [Full comparison with 1.8 (Korean source)](../docs/revision-audit/1.9.0.md)
 
 <a name="️-작업-공간과-실제-작업-모션"></a>
 
@@ -250,7 +250,7 @@ New executables, installers, full runtime assets, and legal materials are provid
 
 This repository preserves product source, testing tools, guides, existing public assets, and licenses; it does not newly upload large executable/installer binaries.
 
-[1.9 detailed records (Korean source)](../docs/versions/1.9.0.md) link actual installer checks, sizes, and hashes. [Existing regression tools (Korean source)](../tools19/regression19.py) and [new check tools (Korean source)](../tools19/new_suites19.py) operate against `소스/` in a repository with the runtime environment prepared.
+[English · 1.9.0](docs/versions/1.9.0.md) · [1.9 detailed records (Korean source)](../docs/versions/1.9.0.md) link actual installer checks, sizes, and hashes. [Existing regression tools (Korean source)](../tools19/regression19.py) and [new check tools (Korean source)](../tools19/new_suites19.py) operate against `소스/` in a repository with the runtime environment prepared.
 
 For the 1.9.0 public baseline, the older generated `FlipRing.spec` and `installer.iss` were removed after comparison with the originals.
 
@@ -266,7 +266,7 @@ Deletion of the two public files is included in the full change comparison.
 
 - Improves file/folder dialogs, PDF page numbers, high-scaling icons/previews, and scroll access on small screens.
 
-- [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md) · [Screen guide (Korean source)](../소스/1.8-화면안내.md)
+- [English · 1.8.0](docs/versions/1.8.0.md) · [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md) · [Screen guide (Korean source)](../소스/1.8-화면안내.md)
 
 - [163 feature checks and motion-synchronization verification (Korean source)](../docs/2026-11-02_검사실행구성보완.md) are recorded separately. This follow-up record concerns the preserved 1.8.0 product and check execution.
 
@@ -282,7 +282,7 @@ Deletion of the two public files is included in the full change comparison.
 
 - Retains the Shift radial menu, original preservation, PDF/Korean-English OCR, language settings, and Explorer selection from history.
 
-- [1.7 changes and verification scope (Korean source)](../docs/versions/1.7.0.md) · [Usage and reproducing checks (Korean source)](../소스/1.7-새기능안내.md)
+- [English · 1.7.0](docs/versions/1.7.0.md) · [1.7 changes and verification scope (Korean source)](../docs/versions/1.7.0.md) · [Usage and reproducing checks (Korean source)](../소스/1.7-새기능안내.md)
 
 **Basic structure** — radial menu/tray, conversion, and PDF processing
 
@@ -304,18 +304,18 @@ Connects file conversion and PDF processing around a radial menu and task queues
 
 | Confirmed version/baseline | Preservation scope | Source/description | Comparison |
 | :--- | :--- | :--- | :--- |
-| **1.2.0** | Installer configuration AppVersion =1.2.0 identifies earlier Mono source | [Folder (Korean source)](../history/1.2.0/) · [Description (Korean source)](../docs/versions/1.2.0.md) | No evidence for preceding comparison target/order |
+| **1.2.0** | Installer configuration AppVersion =1.2.0 identifies earlier Mono source | [Folder (Korean source)](../history/1.2.0/) · [English · 1.2.0](docs/versions/1.2.0.md) · [Description (Korean source)](../docs/versions/1.2.0.md) | No evidence for preceding comparison target/order |
 | **Before soft-design work** | Partial baseline containing only app, PDF screen, and GUI checks | [Folder (Korean source)](../history/부드러운디자인-작업전/) · [Description (Korean source)](../docs/versions/부드러운디자인-작업전.md) | No evidence for preceding comparison target/order |
 | **Before button-motion work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/버튼모션-작업전/) · [Description (Korean source)](../docs/versions/버튼모션-작업전.md) | No evidence for preceding comparison target/order |
 | **Before combo work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/콤보-작업전/) · [Description (Korean source)](../docs/versions/콤보-작업전.md) | No evidence for preceding comparison target/order |
 | **Before tab-afterimage work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/탭잔상-작업전/) · [Description (Korean source)](../docs/versions/탭잔상-작업전.md) | No evidence for preceding comparison target/order |
 | **Before hover-contrast work** | Partial baseline containing only app and GUI checks | [Folder (Korean source)](../history/호버대비-작업전/) · [Description (Korean source)](../docs/versions/호버대비-작업전.md) | No evidence for preceding comparison target/order |
-| **1.4.0** | Installer configuration AppVersion =1.4.0 identifies source before the studio redesign | [Folder (Korean source)](../history/1.4.0/) · [Description (Korean source)](../docs/versions/1.4.0.md) | [Full differences from 1.2.0 (Korean source)](../docs/diffs/1.4.0.patch) |
+| **1.4.0** | Installer configuration AppVersion =1.4.0 identifies source before the studio redesign | [Folder (Korean source)](../history/1.4.0/) · [English · 1.4.0](docs/versions/1.4.0.md) · [Description (Korean source)](../docs/versions/1.4.0.md) | [Full differences from 1.2.0 (Korean source)](../docs/diffs/1.4.0.patch) |
 | **Before internal-motion work** | 11 Python files preserved before internal-motion expansion | [Folder (Korean source)](../history/내부모션-작업전/) · [Description (Korean source)](../docs/versions/내부모션-작업전.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/내부모션-작업전.patch) |
-| **1.6.0** | Installer configuration AppVersion =1.6.0 identifies source before this work | [Folder (Korean source)](../history/1.6.0/) · [Description (Korean source)](../docs/versions/1.6.0.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/1.6.0.patch) |
-| **1.7.0** | Source expanding this workflow.<br>Installation/actual interaction results are distinguished in separate verification records | [Folder (Korean source)](../history/1.7.0/) · [Description (Korean source)](../docs/versions/1.7.0.md) | [Full differences from 1.6.0 (Korean source)](../docs/diffs/1.7.0.patch) |
-| **1.8.0** | Fixed window, separated areas, and improved scaling renders | [Folder (Korean source)](../history/1.8.0/) · [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md) | [Full differences from 1.7.0 (Korean source)](../docs/diffs/1.8.0.patch) |
-| **1.9.0** | Expanded workspace, recipes, OCR review, and actual-state motion | [Folder (Korean source)](../history/1.9.0/) · [Description (Korean source)](../docs/versions/1.9.0.md) | [Full differences from 1.8.0 (Korean source)](../docs/revision-audit/1.9.0.md) |
+| **1.6.0** | Installer configuration AppVersion =1.6.0 identifies source before this work | [Folder (Korean source)](../history/1.6.0/) · [English · 1.6.0](docs/versions/1.6.0.md) · [Description (Korean source)](../docs/versions/1.6.0.md) | [Full differences from 1.4.0 (Korean source)](../docs/diffs/1.6.0.patch) |
+| **1.7.0** | Source expanding this workflow.<br>Installation/actual interaction results are distinguished in separate verification records | [Folder (Korean source)](../history/1.7.0/) · [English · 1.7.0](docs/versions/1.7.0.md) · [Description (Korean source)](../docs/versions/1.7.0.md) | [Full differences from 1.6.0 (Korean source)](../docs/diffs/1.7.0.patch) |
+| **1.8.0** | Fixed window, separated areas, and improved scaling renders | [Folder (Korean source)](../history/1.8.0/) · [English · 1.8.0](docs/versions/1.8.0.md) · [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md) | [Full differences from 1.7.0 (Korean source)](../docs/diffs/1.8.0.patch) |
+| **1.9.0** | Expanded workspace, recipes, OCR review, and actual-state motion | [Folder (Korean source)](../history/1.9.0/) · [English · 1.9.0](docs/versions/1.9.0.md) · [Description (Korean source)](../docs/versions/1.9.0.md) | [Full differences from 1.8.0 (Korean source)](../docs/revision-audit/1.9.0.md) |
 
 Correspondence between original revisions 1/2 and preserved files was not confirmed. Complete final sources for 1.3/1.5 were also not confirmed, so numbers are not invented to fill gaps. See [preservation scope and comparison limits (Korean source)](../docs/VERSIONS.md).
 
@@ -598,7 +598,7 @@ Original properties such as layout, equations, and macros may vary with format/t
 
 Earlier 1.8 settings/history are preserved in `%LOCALAPPDATA%/PUVKID/DragWheel/`.
 
-New 1.9 uses a separate user-data boundary; [version guidance (Korean source)](../docs/versions/1.9.0.md) records actual checked scope. `running.lock` prevents duplicate execution.
+New 1.9 uses a separate user-data boundary; [English · 1.9.0](docs/versions/1.9.0.md) · [version guidance (Korean source)](../docs/versions/1.9.0.md) records actual checked scope. `running.lock` prevents duplicate execution.
 
 If the user enables Windows autostart, it registers in the current user's Run registry key.
 
@@ -651,20 +651,20 @@ Each description distinguishes partial materials from actual product versions.
 
 | Revision/material | Material folder/original | Detailed description · preceding comparison/scope |
 | :--- | :--- | :--- |
-| **1.2.0** | [Material folder (Korean source)](../history/1.2.0) | [Detailed description (Korean source)](../docs/versions/1.2.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.2.0.md) |
+| **1.2.0** | [Material folder (Korean source)](../history/1.2.0) | [English · 1.2.0](docs/versions/1.2.0.md) · [Detailed description (Korean source)](../docs/versions/1.2.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.2.0.md) |
 | **Before soft-design work** | [Material folder (Korean source)](../history/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%91%EC%97%85%EC%A0%84.md) |
 | **Before button-motion work** | [Material folder (Korean source)](../history/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%B2%84%ED%8A%BC%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
 | **Before combo work** | [Material folder (Korean source)](../history/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EC%BD%A4%EB%B3%B4-%EC%9E%91%EC%97%85%EC%A0%84.md) |
 | **Before tab-afterimage work** | [Material folder (Korean source)](../history/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%ED%83%AD%EC%9E%94%EC%83%81-%EC%9E%91%EC%97%85%EC%A0%84.md) |
 | **Before hover-contrast work** | [Material folder (Korean source)](../history/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%ED%98%B8%EB%B2%84%EB%8C%80%EB%B9%84-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| **1.4.0** | [Material folder (Korean source)](../history/1.4.0) | [Detailed description (Korean source)](../docs/versions/1.4.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.4.0.md) |
+| **1.4.0** | [Material folder (Korean source)](../history/1.4.0) | [English · 1.4.0](docs/versions/1.4.0.md) · [Detailed description (Korean source)](../docs/versions/1.4.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.4.0.md) |
 | **Before internal-motion work** | [Material folder (Korean source)](../history/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84) | [Detailed description (Korean source)](../docs/versions/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%85%98-%EC%9E%91%EC%97%85%EC%A0%84.md) |
-| **1.6.0** | [Material folder (Korean source)](../history/1.6.0) | [Detailed description (Korean source)](../docs/versions/1.6.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.6.0.md) |
-| **1.7.0** | [Material folder (Korean source)](../history/1.7.0) | [Detailed description (Korean source)](../docs/versions/1.7.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.7.0.md) |
-| **1.8.0** | [Material folder (Korean source)](../history/1.8.0) | [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.8.0.md) |
-| **1.9.0** | [Material folder (Korean source)](../history/1.9.0) | [Detailed description (Korean source)](../docs/versions/1.9.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.9.0.md) |
-| **1.10.0** | [Folder (Korean source)](../history/1.10.0/) | [Description (Korean source)](../docs/versions/1.10.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.10.0.md) |
-| **1.11.0** | [Folder (Korean source)](../history/1.11.0/) | [Description (Korean source)](../docs/versions/1.11.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.11.0.md) |
+| **1.6.0** | [Material folder (Korean source)](../history/1.6.0) | [English · 1.6.0](docs/versions/1.6.0.md) · [Detailed description (Korean source)](../docs/versions/1.6.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.6.0.md) |
+| **1.7.0** | [Material folder (Korean source)](../history/1.7.0) | [English · 1.7.0](docs/versions/1.7.0.md) · [Detailed description (Korean source)](../docs/versions/1.7.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.7.0.md) |
+| **1.8.0** | [Material folder (Korean source)](../history/1.8.0) | [English · 1.8.0](docs/versions/1.8.0.md) · [1.8.0 reading guide (Korean and English)](../docs/versions/1.8.0-reading.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.8.0.md) |
+| **1.9.0** | [Material folder (Korean source)](../history/1.9.0) | [English · 1.9.0](docs/versions/1.9.0.md) · [Detailed description (Korean source)](../docs/versions/1.9.0.md)<br>[Full comparison/scope (Korean source)](../docs/revision-audit/1.9.0.md) |
+| **1.10.0** | [Folder (Korean source)](../history/1.10.0/) | [English · 1.10.0](docs/versions/1.10.0.md) · [Description (Korean source)](../docs/versions/1.10.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.10.0.md) |
+| **1.11.0** | [Folder (Korean source)](../history/1.11.0/) | [English · 1.11.0](docs/versions/1.11.0.md) · [Description (Korean source)](../docs/versions/1.11.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.11.0.md) |
 | **1.12.0** | [Folder (Korean source)](../history/1.12.0/) | [English · 1.12.0](docs/versions/1.12.0.md) · [Description (Korean source)](../docs/versions/1.12.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.12.0.md) |
 | **1.14.0** | [Folder](../history/1.14.0/) | [English · 1.14.0](docs/versions/1.14.0.md) · [Description (Korean source)](../docs/versions/1.14.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.14.0.md) |
 | **1.13.0** | [Folder (Korean source)](../history/1.13.0/) | [English · 1.13.0](docs/versions/1.13.0.md) · [Description (Korean source)](../docs/versions/1.13.0.md)<br>[Full comparison (Korean source)](../docs/revision-audit/1.13.0-직전비교.md) |
