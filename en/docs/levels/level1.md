@@ -21,7 +21,9 @@ Use **Preview result** before saving when you want to check the appearance or se
 | Find a previous task | **History** |
 | Change the language, theme, or motion settings | **Settings** |
 
-Look under **More tools** for the workspace, quick actions, external helpers and app information. See the [Windows release](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0) and the [bilingual usage guide](../../../docs/1.15-사용안내.md#english).
+Look under **More tools** for the workspace, quick actions, external helpers and app information. See the [bilingual usage guide](../../../docs/1.15-사용안내.md#english).
+
+On the [Windows 1.15.0 release page](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0), choose Setup.exe to install FlipRing or the Windows ZIP to run it from an extracted folder. Extract the entire ZIP and run FlipRing from that folder. The Source ZIP is for building FlipRing.
 
 ## Read earlier versions
 

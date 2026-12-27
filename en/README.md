@@ -27,6 +27,8 @@ A Windows app for file conversion, PDF editing, and OCR in one screen.
 
 Four main destinations and a More tools menu reduce the initial information density.
 
+On the [Windows 1.15.0 release page](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/tag/v1.15.0), choose Setup.exe to install FlipRing or the Windows ZIP to run it from an extracted folder. Extract the entire ZIP and run FlipRing from that folder. The Source ZIP is for building FlipRing.
+
 Preview converts a temporary copy of one input file up to 128 MiB. Folders are not accepted as input. The displayed output size is measured from the temporary result. For a folder result, it sums the sizes of the generated files. After 60 seconds, the app requests cancellation and retains the temporary files until the worker finishes. Preview uses the same conversion engine and reports format-loss warnings.
 
 Existing formats, PDF/OCR, Korean/English, and light/dark/system themes remain available.
