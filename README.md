@@ -305,6 +305,11 @@ FFmpeg·LibreOffice·Tesseract 등은 선택한 기능에 필요한 경우 준�
 | **OCR** | Tesseract를 이용한 한국어·영어 인식과 문서 출력 |
 | **결과 보존** | 기존 이름과 충돌하면 새 이름으로 출력 |
 
+![흐름도 · 선택한 파일 → 형식 분류와 출력 선택 → Python 변환 → FFmpeg / Pandoc / LibreOffice → PDF 작업과 OCR → 새 결과 파일](docs/images/portfolio-flow/c0f5deb6ffe6814f.png)
+
+<details>
+<summary>Mermaid 원문</summary>
+
 ```mermaid
 flowchart LR
     A[선택한 파일] --> B[형식 분류와 출력 선택]
@@ -315,6 +320,8 @@ flowchart LR
     D --> F
     E --> F
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 
