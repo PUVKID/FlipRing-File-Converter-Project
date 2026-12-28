@@ -60,7 +60,7 @@ HWP·HWPX의 PDF·Word 등 기존 읽기 변환과 Office 문서 변환에는 Li
 
 실행 파일과 설치 파일에는 코드 서명 인증서가 적용되지 않았습니다.
 
-[1.10 개발 이력](docs/versions/1.10.0.md) · [1.11 실제 검사](docs/versions/1.11.0.md) · [전체 소스](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/download/v1.11.0/플립링-1.11.0-전체소스.zip)
+[1.10 개발 이력](docs/versions/1.10.0.md) · [1.11 실제 검사](docs/versions/1.11.0.md) · [공개 소스 ZIP (671,431,794바이트)](https://github.com/PUVKID/FlipRing-File-Converter-Project/releases/download/v1.11.0/FlipRing-1.11.0-Source.zip)
 
 # 변경 기록
 
